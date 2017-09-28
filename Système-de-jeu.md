@@ -13,6 +13,9 @@ Il sera ensuite disponible tout le long du mode gestion un indicateur montrant l
 
 ### Événements aléatoires 
 
+Des événements aléatoires peuvent survenir à tout moment de la gestion, plus la position sociale du joueur est élevée et plus il a accès à différents événements.
+_Exemple : Un laniste du plus petit rang n'aura aucun problème politique à régler._
+
 ## Combat
 
 Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le joueur.
