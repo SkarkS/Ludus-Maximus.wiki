@@ -1,0 +1,14 @@
+Le jeu se divise en deux modes principaux, gestion et combat.
+
+## Gestion
+
+L'écran principal est une vue de la ville mettant à disposition : 
+
+- Le Ludus.
+- L'arène.
+- Le marché.
+- Le sénat (Disponible à partir de l'entrée au sénat du laniste).
+
+## Combat
+
+Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le joueur.
