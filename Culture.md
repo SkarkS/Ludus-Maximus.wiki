@@ -1,4 +1,4 @@
-Les gladiateurs ont tous une culture attribuée selon la façon dont on l'a obtenu.
+Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont tous une culture attribuée selon la façon dont on l'a obtenu.
 Les gladiateurs auront un prénom tiré aléatoirement d'une liste en fonction de leur culture.
 Les stats des gladiateurs seront différentes selon leur culture.
 Les gladiateurs sont sujets aux tensions culturelles si de gros groupes appartenant à la même culture se forment dans le 		    ludus.
