@@ -1,3 +1,5 @@
-Il existe des paires de statistiques qui sont contraires l'une à l'autre  : 
-- Force et Vitesse 
-- Volonté et Obéissance
+Force: Calculs de Dommages
+Vitesse: Qui frappe en premier/Esquive
+Volonté: Chance de crit/Temps de guérison/Chances de survie à un coup mortel
+Obéissance: Chance d'obéir a un ordre/Discipline
+Précision: Chance de Toucher
