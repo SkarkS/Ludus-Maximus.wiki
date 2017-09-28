@@ -59,6 +59,7 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 
 ## Syriens
 - Ashur
+- Syr
 
 ## Germains
 - Hugo
