@@ -4,7 +4,7 @@ Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des
 
 ## Classe
 
-Les gladiateurs commencent tous au rang de Provocator, au bout de x victoires ils peuvent prendre l'une des classes suivantes:
+Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
 
 - Mirmillion
 - Thraex
