@@ -31,3 +31,5 @@ Il est possible d'entraîner un gladiateur à certaines compétences.
 La chambre de champion permet de freiner complètement la baisse de compétences, il n'y a cependant qu'un nombre limité de places disponibles.
 
 Le nombre de places est augmenté avec l'évolution du Ludus.
+
+Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
