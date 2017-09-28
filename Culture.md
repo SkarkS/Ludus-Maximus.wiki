@@ -4,7 +4,7 @@ Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gl
 
 Il existe 6 cultures:
 - Gaulois
-- Thrace
+- Thraces
 - Syriens
 - Germains
 - Africains
