@@ -4,7 +4,7 @@ Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des
 
 ## Classe
 
-Les gladiateurs commencent tous au rang de Provocateur, au bout de x victoires ils peuvent prendre l'une des classes suivantes:
+Les gladiateurs commencent tous au rang de Provocator, au bout de x victoires ils peuvent prendre l'une des classes suivantes:
 
 - Mirmillion
 - Thrace
@@ -14,6 +14,6 @@ Les gladiateurs commencent tous au rang de Provocateur, au bout de x victoires i
 
 ## Doctor
 
-* Article détailé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)
+_ Article détailé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)
 
 Il est possible de promouvoir n'importe quel gladiateur au rang de Doctor.
