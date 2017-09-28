@@ -64,7 +64,7 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 ## Germains
 - Hugo
 
-## Centre Africains
+## Africains
 - Mamadou
 
 ## Romains
