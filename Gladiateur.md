@@ -17,3 +17,7 @@ Les gladiateurs commencent tous au rang de Provocator, au bout de x victoires il
 *Article détaillé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)*
 
 Il est possible de promouvoir n'importe quel gladiateur au rang de [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor).
+
+## Blessures
+
+Les gladiateurs guérissent de leurs blessures en plus ou moins de temps selon la gravité de la blessure.
