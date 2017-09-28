@@ -3,7 +3,7 @@
 Ludus Maximus est un jeu de gestion de ludus disponible sur Windows et développé par 2 étudiants à l'aide de Unity.
 Le joueur incarnera un laniste qui devra gérer son Ludus au fil des années.
 
-## I – Statistiques personnelles
+## I – [Gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs)
 
 ## II – Culture
 
