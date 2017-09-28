@@ -1,19 +1,19 @@
-##Force
+## Force
 
 Calculs de Dommages
 
-##Vitesse
+## Vitesse
 
 Qui frappe en premier/Esquive
 
-##Volonté
+## Volonté
 
 Chance de crit/Temps de guérison/Chances de survie à un coup mortel
 
-##Obéissance
+## Obéissance
 
 Chance d'obéir a un ordre/Discipline
 
-##Précision
+## Précision
 
 Chance de Toucher
