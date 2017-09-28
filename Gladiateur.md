@@ -1,3 +1,19 @@
 Les gladiateurs ont tous un [prénom](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) différent généré aléatoirement depuis une liste selon leur [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture).
 
 Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) des gladiateurs seront différentes selon leur culture.
+
+## Classe
+
+Les gladiateurs commencent tous au rang de Provocateur, au bout de x victoires ils peuvent prendre l'une des classes suivantes:
+
+- Mirmillion
+- Thrace
+- Hoplomaque
+- Secutor
+- Réitaire
+
+## Doctor
+
+* Article détailé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)
+
+Il est possible de promouvoir n'importe quel gladiateur au rang de Doctor.
