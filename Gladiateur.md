@@ -14,6 +14,6 @@ Les gladiateurs commencent tous au rang de Provocator, au bout de x victoires il
 
 ## Doctor
 
-__Article détaillé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)
+__ Article détaillé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)
 
 Il est possible de promouvoir n'importe quel gladiateur au rang de Doctor.
