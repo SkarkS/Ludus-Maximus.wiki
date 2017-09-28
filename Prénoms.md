@@ -40,7 +40,22 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 - Verotutis
 
 ## Thraces
+- Amadocos
+- Beithys
+- Berisades
+- Cotys
+- Hebryzelmis
+- Kersobleptès
+- Ketriporis
+- Maesades
+- Raizdos
+- Rhescuporis
+- Sadokos
+- Seuthès
+- Sitalkès
+- Sparadokos
 - Spartacus
+- Térès
 
 ## Syriens
 - Ashur
