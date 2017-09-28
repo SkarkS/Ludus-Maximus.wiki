@@ -1,3 +1,5 @@
+Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont tous un prénom différent généré aléatoirement depuis une liste selon leur [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture).
+
 ## Gaulois
 - Crixus
 
