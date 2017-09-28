@@ -11,6 +11,8 @@ L'écran principal est une vue de la ville mettant à disposition :
 
 Il sera ensuite disponible tout le long du mode gestion un indicateur montrant l'année, le mois, le jour et l'heure qui passe.
 
+### Événements aléatoires 
+
 ## Combat
 
 Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le joueur.
