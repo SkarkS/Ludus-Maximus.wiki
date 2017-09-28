@@ -8,3 +8,5 @@ Le joueur incarnera un laniste qui devra gérer son Ludus au fil des années.
 ## [Culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture)
 
 ## [Marchand](https://github.com/SkarkS/Ludus-Maximus/wiki/Marchand)
+
+## Mesure du temps hors combat
