@@ -2,7 +2,19 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 
 Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tiré aléatoirement d'une liste en fonction de leur culture.
 
-Les statistiques des gladiateurs seront différentes selon leur culture.
+Il existe 6 cultures:
+- Gaulois
+- Thrace
+- Syriens
+- Germains
+- Centre Africains
+- Romains
+
+## Statistiques
+
+Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) des gladiateurs seront différentes selon leur culture.
+
+## Relations
 
 Des tensions culturelles apparaissent si de gros groupes appartenant à la même culture se forment dans le Ludus.
 
