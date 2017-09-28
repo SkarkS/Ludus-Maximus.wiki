@@ -14,7 +14,8 @@ Il sera ensuite disponible tout le long du mode gestion un indicateur montrant l
 ### Événements aléatoires 
 
 Des événements aléatoires peuvent survenir à tout moment de la gestion, plus la position sociale du joueur est élevée et plus il a accès à différents événements.
-_Exemple : Un laniste du plus petit rang n'aura aucun problème politique à régler._
+
+_Exemple : Un laniste du plus petit rang n'aura aucun problème politique à régler ou de soirée à organiser._
 
 ## Combat
 
