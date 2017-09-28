@@ -1,28 +1,10 @@
 # Ludus Maximus
 
 Ludus Maximus est un jeu de gestion de ludus disponible sur Windows et développé par 2 étudiants à l'aide de Unity.
-
 Le joueur incarnera un laniste qui devra gérer son Ludus au fil des années.
 
 ## I – Statistiques personnelles
-	1 - Il existe des paires de statistiques qui sont contraires l'une à l'autre  :
-		a. Force et Vitesse
-		b. Volonté et Obéissance
-	2 – Les stats des gladiateurs seront différentes selon leur culture. *Voir II ; 3*
-
 
 ## II – Culture
-	1 – Les gladiateurs ont tous une culture attribuée selon la façon dont on l'a obtenu.
-	2 – Les gladiateurs auront un prénom tiré aléatoirement d'une liste en fonction de leur culture.
-	3 – Les stats des gladiateurs seront différentes selon leur culture.
-	4 - Les gladiateurs sont sujets aux tensions culturelles si de gros groupes appartenant à la même culture se forment dans le Ludus.
-	5 - Le gladiateur peut ne pas aimer une ou plusieurs cultures, cette haine est générée aléatoirement à l'instanciation du gladiateur.
-	6 - Un bonus peut être obtenu en mettant des gladiateurs de la même culture ensembles au combat.
-	7 - Un gladiateur obtient un malus si il combat avec un gladiateur dont il n'aime pas la culture.
 
 ## III - Marchands
-	1 - Les marchands ne fournissent pas tous des esclaves de la même culture.
-		a.1. Les marchands d'esclaves romains vendent des gaulois, des germains et des thraces, ils sont les marchands les plus fréquents au marché, il est rare qu'ils vendent de tout, en général c'est l'une des 3 cultures qui est vendue.
-		a.2. Les marchands venant d'Afrique du nord vendent des esclaves d'Afrique centrale, ils sont plus rares au marché que les marchands romains.
-		a.3. Les marchands venant du moyen orient vendent des syriens, ils sont aussi rares que les marchands venant d'Afrique du nord.
-		a.4. Des romains libres peuvent être recrutés dans le Ludus, ils se rendent au marché pour établir un contrat avec un laniste.
