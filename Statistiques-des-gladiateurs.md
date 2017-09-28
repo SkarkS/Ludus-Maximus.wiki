@@ -1,6 +1,6 @@
 ## Force
 
-Calculs de Dommages
+Calculs de Dommages et des PV
 
 ## Vitesse
 
