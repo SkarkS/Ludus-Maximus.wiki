@@ -7,7 +7,7 @@ Il existe 6 cultures:
 - Thrace
 - Syriens
 - Germains
-- Centre Africains
+- Africains
 - Romains
 
 ## Statistiques
