@@ -1,6 +1,6 @@
 Il est possible de nommer Doctor l'un de ses [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) afin qu'il entraîne et calme les autres gladiateurs.
 
-## Buffs
+# Buffs
 
 Plus un gladiateur a de victoires avant d'être nommé Doctor et plus il augmentera [l'obéissance](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) de tous les autres gladiateurs.
 
@@ -12,6 +12,6 @@ Le Doctor buff aussi la montée d'une [compétence](https://github.com/SkarkS/Lu
 - Secutor -> Force et Vitesse
 - Réitaire -> Précision
 
-## Temps d'activation
+# Temps d'activation
 
 Une fois nommé, il faut attendre 1 mois avant que les effets du Doctor s'activent (Buff d’obéissance et de compétences).
