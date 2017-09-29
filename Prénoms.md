@@ -1,6 +1,6 @@
 Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont tous un prénom différent généré aléatoirement depuis une liste selon leur [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture).
 
-## Gaulois
+# Gaulois
 - Abellio
 - Albiorix
 - Baicorixus
@@ -39,7 +39,7 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 - Vasso
 - Verotutis
 
-## Thraces
+# Thraces
 - Amadocos
 - Beithys
 - Berisades
@@ -57,15 +57,53 @@ Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateurs) ont 
 - Spartacus
 - Térès
 
-## Syriens
+# Syriens
 - Ashur
 - Syr
 
-## Germains
-- Hugo
+# Germains
+- Adalrik
+- Alrik
+- Arnvald
+- Beowulf
+- Bruno
+- Carl
+- Childeric
+- Dagmar
+- Didrik
+- Edgar
+- Ewald
+- Frederik
+- Frederic
+- Fulrad
+- Harald
+- Hugo 
+- Ingolf
+- Isembard
+- Knut
+- Karl
+- Carl
+- Ludwig
+- Manfred
+- Mauger
+- Norman
+- Odon
+- Osbern
+- Ralf
+- Rolf
+- Siegfried
+- Siegmund
+- Thorlak
+- Ulric
+- Ulrik
+- Valdemar
+- Vulfran
+- Waldemar
+- Wolfgang
+- Yves
 
-## Africains
+# Africains
 - Mamadou
 
-## Romains
+# Romains
 - Caius
