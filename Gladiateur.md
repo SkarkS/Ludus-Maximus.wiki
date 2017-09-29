@@ -23,3 +23,7 @@ Il est possible de promouvoir n'importe quel gladiateur au rang de [Doctor](http
 ## Blessures
 
 Les gladiateurs guérissent de leurs blessures en plus ou moins de temps selon la gravité de la blessure.
+
+## Altération de statut
+
+Il est possible que certaines altérations de statuts suivent le gladiateur même après un combat.
