@@ -1,4 +1,4 @@
-Il existe deux types de réputation : 
+# Deux types de réputation : 
 
 ## Réputation du [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus)
 
