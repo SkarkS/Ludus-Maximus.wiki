@@ -7,3 +7,7 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 - Chambre de champion (La meilleure), les [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) du gladiateur ne baissent pas dans cette chambre.
 - Chambre normale.
 - L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
+
+# Entraînement
+
+Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
