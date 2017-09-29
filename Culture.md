@@ -18,10 +18,10 @@ Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des
 
 ## Relations
 
-Des tensions culturelles apparaissent si de gros groupes appartenant à la même culture se forment dans le Ludus.
+Des tensions culturelles apparaissent si de gros groupes appartenant à la même culture se forment dans le [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus).
 
 Un gladiateur peut ne pas aimer une ou plusieurs cultures, cette haine est générée aléatoirement pour chacun d'entre eux.
 
-Un bonus peut être obtenu en mettant des gladiateurs de la même culture ensembles au combat.
+Un bonus peut être obtenu en mettant des gladiateurs de la même culture ensembles au [combat](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat).
 
 Un gladiateur obtient un malus si il combat avec un gladiateur dont il n'aime pas la culture.
