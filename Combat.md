@@ -1,3 +1,9 @@
+# Système de combat
+
+Les combat se deroulent au tour par tour, chaque gladiateur a acces a une attaque de base et 4 attaques speciales en fonction de leur classe.
+
+Un systeme de fatigue est mis en place, les attaques ont un cout en endurance et le gladiateur reprend de l'endurance a chaque tour.
+
 # Foule
 
 ## Etats de la foule
