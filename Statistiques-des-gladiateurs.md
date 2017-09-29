@@ -1,36 +1,36 @@
-## Compétences
+# Compétences
 
-### Force
+## Force
 
 Calculs de Dommages
 
-### Vitesse
+## Vitesse
 
 Qui frappe en premier/Esquive
 
-### Volonté
+## Volonté
 
 Chance de crit/Temps de guérison/Chances de survie à un coup mortel
 
-### Obéissance
+## Obéissance
 
 Chance d'obéir a un ordre/Discipline
 
-### Résilience
+## Résilience
 
 Défense
 
-### Précision
+## Précision
 
 Chance de Toucher
 
-## Evolution des compétences
+# Evolution des compétences
 
 Les compétences baissent toutes au fil du temps.
 
 Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) à certaines compétences.
 
-### Moyens de freiner la baisse de compétence
+## Moyens de freiner la baisse de compétence
 
 La [chambre de champion](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) permet de freiner complètement la baisse de compétences, il n'y a cependant qu'un nombre limité de places disponibles.
 
