@@ -28,11 +28,11 @@ Chance de Toucher
 
 Les compétences baissent toutes au fil du temps.
 
-Il est possible d'entraîner un gladiateur à certaines compétences.
+Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) à certaines compétences.
 
 ### Moyens de freiner la baisse de compétence
 
-La chambre de champion permet de freiner complètement la baisse de compétences, il n'y a cependant qu'un nombre limité de places disponibles.
+La [chambre de champion](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) permet de freiner complètement la baisse de compétences, il n'y a cependant qu'un nombre limité de places disponibles.
 
 Le nombre de places est augmenté avec l'évolution du Ludus.
 
