@@ -6,4 +6,4 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 
 - Chambre de champion (La meilleure), les compétences du gladiateur ne baissent pas dans cette chambre.
 - Chambre normale.
-- L'écurie (Places illimitées mais qualité de la chambre pitoyable).
+- L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que l'obéissance et la volonté.
