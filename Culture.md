@@ -8,15 +8,15 @@ Il existe 6 cultures:
 - Africains
 - Romains
 
-## Prénoms
+# Prénoms
 
 Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tiré aléatoirement d'une liste en fonction de leur culture.
 
-## Statistiques
+# Statistiques
 
 Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) des gladiateurs seront différentes selon leur culture.
 
-## Relations
+# Relations
 
 Des tensions culturelles apparaissent si de gros groupes appartenant à la même culture se forment dans le [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus).
 
