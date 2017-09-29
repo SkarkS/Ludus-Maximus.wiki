@@ -1,6 +1,6 @@
 Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur).
 
-## Chambres
+# Chambres
 
 Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
 
