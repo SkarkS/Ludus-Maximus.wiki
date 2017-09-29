@@ -8,7 +8,7 @@ Il n'y a pas de bonus remporté à la fin du combat.
 
 ### Joyeuse
 Visuellement la foule bouge, des poings en l'air sont lancés.
-Le bonus de réputation et d'argent est moyen.
+Le bonus de réputation et [d'argent](https://github.com/SkarkS/Ludus-Maximus/wiki/Economie) est moyen.
 
 ### Surexcitée
 Visuellement La foule est ultra mobile, les gens forniquent, les femmes montrent leurs seins, ils crient.
