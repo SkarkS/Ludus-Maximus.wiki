@@ -2,6 +2,8 @@ Les gladiateurs ont tous un [prénom](https://github.com/SkarkS/Ludus-Maximus/wi
 
 Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) des gladiateurs seront différentes selon leur culture.
 
+Un gladiateur a toujours 100PV au maximum
+
 ## Classe
 
 Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
