@@ -20,3 +20,5 @@ _Exemple : Un laniste du plus petit rang n'aura aucun problème politique à ré
 ## Combat
 
 Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le joueur.
+
+Un gladiateur à la possibilité de ne pas obéir si son obéissance est trop faible.
