@@ -9,3 +9,8 @@ Le joueur peut gravir des échelons politiques, le but de cette ascension est d'
 - Questeur
 - Préteur
 - Consul
+
+Afin de grimper à l’échelon suivant le joueur devra remplir plusieurs conditions : 
+
+- Payer la somme d'argent demandée pour soudoyer des hommes de rang supérieur et obtenir leur parrainage.
+- Avoir une popularité suffisante.
