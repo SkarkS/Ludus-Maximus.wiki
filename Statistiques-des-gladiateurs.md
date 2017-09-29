@@ -2,7 +2,7 @@
 
 ### Force
 
-Calculs de Dommages et des PV
+Calculs de Dommages
 
 ### Vitesse
 
@@ -15,6 +15,10 @@ Chance de crit/Temps de guérison/Chances de survie à un coup mortel
 ### Obéissance
 
 Chance d'obéir a un ordre/Discipline
+
+### Résilience
+
+Défense
 
 ### Précision
 
