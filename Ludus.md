@@ -1,0 +1,1 @@
+Le Ludus est la base d'opération du joueur, c'est ici que résident les gladiateurs.
