@@ -1,4 +1,4 @@
-## Rangs
+# Rangs
 
 Le joueur peut gravir des échelons politiques, le but de cette ascension est d'avoir accès à de meilleures [arènes](https://github.com/SkarkS/Ludus-Maximus/wiki/Ar%C3%A8nes) et à de nouvelles améliorations du [Ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus).
 
