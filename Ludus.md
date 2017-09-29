@@ -1,9 +1,9 @@
-Le Ludus est la base d'opération du joueur, c'est ici que résident les gladiateurs.
+Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur).
 
 ## Chambres
 
 Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
 
-- Chambre de champion (La meilleure), les compétences du gladiateur ne baissent pas dans cette chambre.
+- Chambre de champion (La meilleure), les [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) du gladiateur ne baissent pas dans cette chambre.
 - Chambre normale.
 - L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
