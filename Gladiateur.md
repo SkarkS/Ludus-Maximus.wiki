@@ -26,6 +26,6 @@ Les gladiateurs guérissent de leurs blessures en plus ou moins de temps selon l
 
 # Altération de statut
 
-*Article détaillé [Statut](https://github.com/SkarkS/Ludus-Maximus/wiki/Statut)*
+*Article détaillé [Statuts](https://github.com/SkarkS/Ludus-Maximus/wiki/Statut)*
 
 Il est possible que certaines altérations de statuts suivent le gladiateur même après un [combat](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat).
