@@ -8,5 +8,7 @@ Les marchands ne fournissent pas tous des esclaves de la même [culture](https:/
 
 - Des Romains libres peuvent être recrutés dans le Ludus, ils se rendent au marché pour établir un contrat avec 			     un laniste.
 
-
 Les marchands sont en ville pour une durée limitée et leur venue est annoncée dans le calendrier.
+
+//A valider
+Plus on achète d'esclaves à un marchand et plus ses prix sont faibles, cependant le prix des autres marchands augmente.
