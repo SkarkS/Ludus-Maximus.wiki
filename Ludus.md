@@ -11,3 +11,11 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 # Entraînement
 
 Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
+
+# Orgie
+
+Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs.
+
+# Punition
+
+Il est possible de punir des gladiateurs pour faire augmenter leur obéissance au détriment de leur volonté.
