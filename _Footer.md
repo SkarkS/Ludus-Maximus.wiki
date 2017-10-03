@@ -1,1 +1,1 @@
-Copyright © 2017 🐙 Octocorn 🦄
+Copyright ©️ 2017 🐙 Octocorn 🦄
