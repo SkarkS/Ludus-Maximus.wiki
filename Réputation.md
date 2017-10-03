@@ -13,7 +13,7 @@ Le ludus peut perdre en réputation suite à :
 - Un gladiateur prévu manquant pour un jeu (Blessé, fatigué, mort).
 - Un événement aléatoire.
 
-## Réputation du [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) :rage1:
+## Réputation du [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur)
 
 Pour qu'un gladiateur gagne en réputation il doit : 
 - Gagner des combats.
