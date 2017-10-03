@@ -24,27 +24,5 @@ Un gladiateur doit avoir un niveau minimum pour porter un équipement de plus en
 
 ## Bar
 
-### Alcool
-
-Il est possible d'acheter différents alcools au bar.
-
-// -------------- A VALIDER DÉBUT ---------------
-// L'alcool donne instantanément de la volonté et de l'obéissance aux gladiateurs
-// OU
-// L'alcool donne instantanément de la volonté mais baisse instantanément l'obéissance des gladiateurs
-// OU
-// L'alcool donne instantanément de la volonté mais baisse l'obéissance pendant 4 jours, après ces 4 jours le malus d'obéissance se transforme en un petit bonus d'obéissance.
-// OU
-// L'alcool donne instantanément de la volonté et de l'obéissance à pratiquement tout les gladiateurs cependant certains gladiateurs se comportent mal avec l'alcool (Caractéristique du personnage) et donc leur volonté augmente très fortement et leur obéissance chute drastiquement.
-// SOLUTION PRÉFÉRÉE DE RAPHAEL : 
-L'alcool offre instantanément de la volonté mais donne un malus d'obéissance pendant 4 jours. Après ces 4 jours le malus d'obéissance se transforme en un petit bonus d'obéissance. Cependant certains gladiateurs se comportent mal avec l'alcool (Caractéristique du personnage) et donc leur volonté augmente très fortement et leur obéissance chute drastiquement instantanément.
-
-// -------------- A VALIDER FIN --------------
-
-### Prostitution
-
-Offrir des prostitué(e)s aux gladiateurs donne un bonus de volonté et d'obéissance à tout les gladiateurs.
-
-/*
-Des femmes contenteront fortement les hétérosexuels (Absence de femmes dans le ludus), des hommes contenteront légèrement les homosexuels (Présence d'autres hommes dans le ludus), les bisexuels seront normalement contentés par les deux sexes séparément mais seront fortement contentés si les deux sexes sont achetés.
-*/
+Le bar permet d'organiser des orgies.
+Les orgies augmentent la volonté des gladiateurs.
