@@ -15,9 +15,3 @@ Les marchands ne fournissent pas tous des esclaves de la même [culture](https:/
 - Les marchands venant du Moyen orient vendent des Syriens, ils sont aussi rares que les marchands venant 				     d'Afrique du nord.
 
 - Des Romains libres peuvent être recrutés dans le Ludus, ils se rendent au marché pour établir un contrat avec 			     un laniste.
-
-## Forge : 🔨 
-
-L'équipement des gladiateurs est améliorable à la forge contre des deniers.
-
-Un gladiateur doit avoir un niveau minimum pour porter un équipement de plus en plus sophistiqué.
