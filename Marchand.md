@@ -1,10 +1,8 @@
-# Plusieurs lieux de commerce 💰 
-
-## Marché aux esclaves ⛓ 
+# Marché aux esclaves ⛓ 
 
 Les marchands d'esclaves sont en ville pour une durée limitée et leur venue est annoncée dans le calendrier.
 
-### Plusieurs types d'esclaves 🎏 
+## Plusieurs types d'esclaves 🎏 
 
 Les marchands ne fournissent pas tous des esclaves de la même [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture) : 
 
