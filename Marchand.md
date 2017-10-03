@@ -22,7 +22,7 @@ L'équipement des gladiateurs est améliorable à la forge contre des deniers.
 
 Un gladiateur doit avoir un niveau minimum pour porter un équipement de plus en plus sophistiqué.
 
-## Bar
+## Maison close
 
 Le bar permet d'organiser des orgies.
 Les orgies augmentent la volonté des gladiateurs.
