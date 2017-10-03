@@ -4,7 +4,7 @@ Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des
 
 Un gladiateur a toujours 100PV au maximum
 
-# Classe
+# Classe 
 
 Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
 
@@ -14,13 +14,13 @@ Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire il
 - Secutor
 - Réitaire
 
-# Doctor
+# Doctor 📏
 
 *Article détaillé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)*
 
 Il est possible de promouvoir n'importe quel gladiateur au rang de [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor).
 
-# Blessures
+# Blessures 💉
 
 Les gladiateurs guérissent de leurs blessures en plus ou moins de temps selon la gravité de la blessure.
 
