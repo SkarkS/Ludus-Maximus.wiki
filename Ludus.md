@@ -1,6 +1,6 @@
 Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur).
 
-# Chambres
+# Chambres 🏘 
 
 Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
 
@@ -8,11 +8,11 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 - Chambre normale.
 - L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
 
-# Entraînement
+# Entraînement :
 
 Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
 
-# Orgie
+# Orgie 🍻 
 
 Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs.
 
