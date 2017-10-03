@@ -8,7 +8,7 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 - Chambre normale.
 - L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
 
-# Entraînement :
+# Entraînement
 
 Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
 
