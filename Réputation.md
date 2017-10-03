@@ -1,6 +1,6 @@
-# Deux types de réputation : 
+# Deux types de réputation 👀  :
 
-## Réputation du [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus)
+## Réputation du [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) 🏚 
 
 Pour que le ludus gagne en réputation plusieurs solutions sont disponibles : 
 - Gagner des [combats](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat) (Plus ou moins de récompense selon l'importance du combat).
