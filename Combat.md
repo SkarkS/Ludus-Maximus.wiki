@@ -4,7 +4,7 @@ Les combat se deroulent au tour par tour, chaque gladiateur a acces a une attaqu
 
 Un systeme de fatigue est mis en place, les attaques ont un cout en endurance et le gladiateur reprend de l'endurance a chaque tour.
 
-# Foule 😮 😀 😆 
+# Foule 👏👏👏 
 
 ## Etats de la foule
 
