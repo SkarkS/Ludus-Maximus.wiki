@@ -40,3 +40,6 @@ L'alcool offre instantanément de la volonté mais donne un malus d'obéissance 
 
 ### Prostitution
 
+Offrir des prostitué(e)s aux gladiateurs donne un bonus de volonté et d'obéissance à tout les gladiateurs.
+
+Des femmes contenteront fortement les hétérosexuels (Absence de femmes dans le ludus), des hommes contenteront légèrement les homosexuels (Présence d'autres hommes dans le ludus), les bisexuels seront normalement contentés par les deux sexes séparément mais seront fortement contentés si les deux sexes sont achetés.
