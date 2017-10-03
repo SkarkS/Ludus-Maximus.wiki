@@ -39,7 +39,6 @@ Il est possible d'acheter différents alcools au bar.
 // SOLUTION PRÉFÉRÉE DE RAPHAEL : 
 L'alcool offre instantanément de la volonté mais donne un malus d'obéissance pendant 4 jours. Après ces 4 jours le malus d'obéissance se transforme en un petit bonus d'obéissance. Cependant certains gladiateurs se comportent mal avec l'alcool (Caractéristique du personnage) et donc leur volonté augmente très fortement et leur obéissance chute drastiquement instantanément.
 
-//Les alcools plairons plus ou moins selon les cultures des gladiateurs
 // -------------- A VALIDER FIN --------------
 
 ### Prostitution
