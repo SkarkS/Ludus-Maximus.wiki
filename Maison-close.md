@@ -1,0 +1,1 @@
+Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs depuis la maison close.
