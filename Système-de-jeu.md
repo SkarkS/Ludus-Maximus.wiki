@@ -11,13 +11,13 @@ L'écran principal est une vue de la ville mettant à disposition :
 
 Il sera ensuite disponible tout le long du mode gestion un indicateur montrant l'année, le mois, le jour et l'heure qui passe.
 
-### Événements aléatoires 
+### Événements aléatoires 🎲 
 
 Des événements aléatoires peuvent survenir à tout moment de la gestion, plus la position sociale du joueur est élevée et plus il a accès à différents événements.
 
 _Exemple : Un laniste du plus petit rang n'aura aucun problème politique à régler ou de soirée à organiser._
 
-## Combat
+## Combat ⚔️ 
 
 Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le joueur.
 
