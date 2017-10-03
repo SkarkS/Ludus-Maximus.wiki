@@ -1,3 +1,5 @@
+Le marché est fermé la nuit.
+
 # Marché aux esclaves ⛓ 
 
 Les marchands d'esclaves sont en ville pour une durée limitée et leur venue est annoncée dans le calendrier.
