@@ -1,6 +1,6 @@
 # Compétences
 
-## Force
+## Force 💪 
 
 Calculs de Dommages
 
@@ -12,19 +12,19 @@ Qui frappe en premier/Esquive
 
 Chance de crit/Temps de guérison/Chances de survie à un coup mortel
 
-## Obéissance
+## Obéissance 📏 
 
 Chance d'obéir a un ordre/Discipline
 
-## Résilience
+## Résilience 🛡 
 
 Défense
 
-## Précision
+## Précision 👁 
 
 Chance de Toucher
 
-# Evolution des compétences
+# Evolution des compétences 📊 
 
 Les compétences baissent toutes au fil du temps.
 
