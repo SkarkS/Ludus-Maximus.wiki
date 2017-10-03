@@ -5,7 +5,7 @@ Le joueur incarnera un laniste qui devra gérer son Ludus au fil des années.
 
 ## [Système de jeu](https://github.com/SkarkS/Ludus-Maximus/wiki/Syst%C3%A8me-de-jeu) ⚙️
 
-## [Gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) ⚔️
+## [Gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) 💪 
 
 ## [Culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture) 🎏
 
