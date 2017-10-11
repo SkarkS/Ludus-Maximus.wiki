@@ -18,7 +18,7 @@ Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
 
 Il s'agit de la chambre stadard.
 
-Un gladiateur affecté voit ses compétences decsendre au rythme ordinaire etilne souffrira pas de malus d'obéissance/volonté.
+Un gladiateur affecté voit ses compétences decsendre au rythme ordinaire et il ne souffrira pas de malus d'obéissance ou de volonté.
 
 ## L'écurie
 
