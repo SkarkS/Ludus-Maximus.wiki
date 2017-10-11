@@ -4,9 +4,28 @@ Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladia
 
 Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
 
-- Chambre de champion (La meilleure), les [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) du gladiateur ne baissent pas dans cette chambre.
-- Chambre normale.
-- L'écurie (Places illimitées mais qualité de la chambre pitoyable), les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
+## Chambre de champion
+
+La [chambre de champion](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) est la meilleure.
+
+Elle permet de freiner complètement la baisse de [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs), il n'y a cependant qu'un nombre limité de places disponibles.
+
+Le nombre de places est augmenté avec l'évolution du Ludus.
+
+Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
+
+## Dortoires
+
+Il s'agit de la chambre stadard.
+
+Un gladiateur affecté voit ses compétences decsendre au rythme ordinaire etilne souffrira pas de malus d'obéissance/volonté.
+
+## L'écurie
+
+L'écurie est la pire des chambres.
+
+Les places sont illimitées mais la qualité du logement est pitoyable.
+Les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
 
 # Entraînement
 
