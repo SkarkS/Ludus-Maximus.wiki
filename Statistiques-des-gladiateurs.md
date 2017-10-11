@@ -32,8 +32,4 @@ Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Max
 
 ## Moyens de freiner la baisse de compétence
 
-La [chambre de champion](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) permet de freiner complètement la baisse de compétences, il n'y a cependant qu'un nombre limité de places disponibles.
-
-Le nombre de places est augmenté avec l'évolution du Ludus.
-
-Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
+Il est possible de freiner la baisse des compétences en affectant le gladiateur a un meilleur [logement](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus#Chambres)
