@@ -6,7 +6,7 @@ Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 
 
 ## Chambre de champion
 
-La [chambre de champion](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) est la meilleure.
+La chambre de champion est la meilleure.
 
 Elle permet de freiner complètement la baisse de [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs), il n'y a cependant qu'un nombre limité de places disponibles.
 
