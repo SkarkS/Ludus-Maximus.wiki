@@ -10,7 +10,7 @@ Il existe 6 cultures :
 
 # Prénoms
 
-Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tiré aléatoirement d'une liste en fonction de leur culture.
+Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tirés aléatoirement d'une liste en fonction de leur culture.
 
 # Statistiques 📊 
 
