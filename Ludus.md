@@ -4,7 +4,7 @@ Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladia
 
 Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
 
-## Chambre de champion
+## Chambre de champion 🏅
 
 La chambre de champion est la meilleure.
 
@@ -14,13 +14,13 @@ Le nombre de places est augmenté avec l'évolution du Ludus.
 
 Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
 
-## Dortoires
+## Dortoire 🛏️
 
 Il s'agit de la chambre stadard.
 
-Un gladiateur affecté voit ses compétences decsendre au rythme ordinaire et il ne souffrira pas de malus d'obéissance ou de volonté.
+Un gladiateur qui y est affecté voit ses compétences decsendre à un rythme ordinaire et il ne souffrira pas de malus d'obéissance ou de volonté.
 
-## L'écurie
+## Ecurie 🐎
 
 L'écurie est la pire des chambres.
 
