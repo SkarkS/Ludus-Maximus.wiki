@@ -12,13 +12,13 @@ Elle permet de freiner complètement la baisse de [compétences](https://github.
 
 Le nombre de places est augmenté avec l'évolution du Ludus.
 
-Plus un gladiateur reste dans la chambre, plus il est haïs des autres.
+Plus un gladiateur reste dans la chambre, plus il est méprisé des autres.
 
-## Dortoire 🛏️
+## Dortoir 🛏️
 
-Il s'agit de la chambre stadard.
+Il s'agit de la chambre standard.
 
-Un gladiateur qui y est affecté voit ses compétences decsendre à un rythme ordinaire et il ne souffrira pas de malus d'obéissance ou de volonté.
+Un gladiateur qui y est affecté voit ses compétences descendre à un rythme ordinaire et il ne souffrira pas de malus d'obéissance ou de volonté.
 
 ## Ecurie 🐎
 
