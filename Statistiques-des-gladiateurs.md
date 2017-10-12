@@ -11,6 +11,10 @@ Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée d
 
 Calculs de Dommages/Taux de défense
 
+Dommages infligés = FRC * 1,25
+
+Dégâts Absorbés = FRC / 2 %
+
 ## Vitesse
 
 Qui frappe en premier/Esquive
