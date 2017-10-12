@@ -4,6 +4,7 @@ Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée d
 4 des 5 compétences fonctionnent par couple:
 - Force et Vitesse
 - Volonté et Obéissance
+
 ** De telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150. **
 
 ## Force 💪 
