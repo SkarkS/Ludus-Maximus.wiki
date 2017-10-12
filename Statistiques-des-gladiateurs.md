@@ -5,23 +5,40 @@ Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée d
 - Force et Vitesse
 - Volonté et Obéissance
 
-** De telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150. **
+?? Les points sont répartis de telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150. ??
 
 ## Force 💪 
 
-Calculs de Dommages/Taux de défense
+La compétence de Force dicte le nombre de dégâts infligés et absorbés par le gladiateur selon les formules suivantes:
+- Dégâts infligés = FRC * 1,25
+- Dégâts absorbés (%) = FRC / 2 
 
-Dommages infligés = FRC * 1,25
-
-Dégâts Absorbés = FRC / 2 %
+| Force  | Dégâts infligés | Dégâts absorbés |
+| ------------- | ------------- | ------------- |
+| 0  | 1  | 0%  |
+| 25  | 31  | 13%  |
+| 50 | 63  | 25%  |
+| 75  | 94  | 38%  |
+| 100  | 125  | 50%  |
 
 ## Vitesse
 
-Qui frappe en premier/Esquive
+La compétence de frappe décide quel gladiateur frappe en premier. Elle décide aussi du taux d'esquive et du ?? nombre d'actions par tour. ??
 
 ## Volonté
 
-Chance de crit/Temps de guérison/Chances de survie à un coup mortel
+La compétence de Volonté influe sur le taux de chance des actions prodigieuses (Coups critiques, survie à un coup mortel, etc...). Elle impacte aussi le temps de guérison et de récupération entre les combats.
+
+La chance d'action prodigieuse (%) est calculée selon cette formule:
+- VNT * 0,20
+
+| Volonté  | Chance de prodige |
+| ------------- | ------------- |
+| 0  | 0%  |
+| 25  | 0.05%  |
+| 50 | 0.10%  |
+| 75  | 0.15%  |
+| 100  | 0.20%  |
 
 ## Obéissance 📏 
 
