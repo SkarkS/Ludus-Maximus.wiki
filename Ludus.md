@@ -12,7 +12,7 @@ Elle permet de freiner complètement la baisse de [compétences](https://github.
 
 Le nombre de places est augmenté avec l'évolution du Ludus.
 
-Plus un gladiateur reste dans la chambre, plus il est méprisé des autres.
+Plus un gladiateur reste dans la chambre,????? plus il est méprisé des autres. ?????
 
 ## Dortoir 🛏️
 
