@@ -1,6 +1,6 @@
 # Compétences
 
-Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée de 0 à 100.
+Chaque [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) possède une liste de 5 compétences, chacune est valorisée de 0 à 100.
 4 des 5 compétences fonctionnent par couple:
 - Force et Vitesse
 - Volonté et Obéissance
