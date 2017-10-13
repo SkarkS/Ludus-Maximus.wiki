@@ -25,7 +25,7 @@ Les talents du mirmillon sont basés sur la force pure.
 
 Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois moins de précision et deux fois plus de coût en endurance.
 
-|  Compétence | Nombre minimal |
+|  Compétence | Minimum nécessaire |
 | ------------- | ------------- |
 | FOR  | 30  |
 | VIT  | 0  |
