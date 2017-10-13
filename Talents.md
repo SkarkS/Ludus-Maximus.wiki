@@ -1,0 +1,33 @@
+Tout les gladiateurs disposent de maximum 4 talents qui varient en fonction de leurs classe et de leurs [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs#comp%C3%A9tences).
+
+# Talents généraux
+
+C'est talents sont accessibles par toutes les classes.
+
+## Jet de sable
+
+Le jet de sable permet de baisser la précision de l'adversaire à 70% pour le prochain tour.
+
+L'adversaire peux esquiver le jet de sable avec les même probabilités qu'un coup normal.???
+
+|  Compétence | Minimum nécessaire |
+| ------------- | ------------- |
+| FOR  | 0  |
+| VIT  | 0  |
+| VOL | 0  |
+| OBE  | 0  |
+
+# Mirmillon
+
+Les talents du mirmillon sont basés sur la force pure.
+
+## Coup puissant
+
+Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois moins de précision et deux fois plus de coût en endurance.
+
+|  Compétence | Nombre minimal |
+| ------------- | ------------- |
+| FOR  | 30  |
+| VIT  | 0  |
+| VOL | 0  |
+| OBE  | 0  |
