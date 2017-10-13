@@ -14,6 +14,14 @@ Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire il
 - Secutor 🔪 🛡 
 - Réitaire 🔱 
 
+# Relations 🗣️
+
+Les gladiateurs ont tous une jauge de relations avec chacun des autres combattants du ludus.
+
+Cette valeur se situe entre 0 et 100 et commence à 50 avec un bonus ou un malus selon les affiliations de [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture#relations-).
+
+Elle augmente à mesure que les gladiateurs triomphent ensemble dans l'arène.
+
 # Doctor 📏
 
 *Article détaillé [Doctor](https://github.com/SkarkS/Ludus-Maximus/wiki/Doctor)*
