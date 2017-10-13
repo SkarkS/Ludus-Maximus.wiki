@@ -27,7 +27,7 @@ L'écurie est la pire des chambres.
 Les places sont illimitées mais la qualité du logement est pitoyable.
 Les compétences baissent fortement ainsi que la volonté, l'obéissance quant à elle monte car l'écurie est synonyme de punition.
 
-# Entraînement
+# Entraînement 🎯
 
 Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
 
@@ -35,6 +35,6 @@ Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières
 
 Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs.
 
-# Punition
+# Punition 📏
 
 Il est possible de punir des gladiateurs pour faire augmenter leur obéissance au détriment de leur volonté.
