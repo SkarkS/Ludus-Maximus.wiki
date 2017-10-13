@@ -1,7 +1,8 @@
 # Compétences
 
-Chaque [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) possède une liste de 5 compétences, chacune est valorisée de 0 à 100.
-4 des 5 compétences fonctionnent par couple:
+Chaque [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) possède une liste de 4 compétences, chacune est valorisée de 0 à 100.
+
+Ces 4 compétences fonctionnent par couple:
 - Force et Vitesse
 - Volonté et Obéissance
 
@@ -25,7 +26,7 @@ La compétence de Force dicte le nombre de dégâts infligés et absorbés par l
 
 ## Vitesse 🏃‍♂️
 
-La compétence de frappe décide quel gladiateur frappe en premier. Elle décide aussi du taux d'esquive et du ?? nombre d'actions par tour. ??
+La compétence de frappe décide quel gladiateur frappe en premier. Elle décide aussi du taux d'esquive et du ????? nombre d'actions par tour. ?????
 
 ## Volonté 🧠
 
@@ -44,7 +45,33 @@ La chance d'action prodigieuse (%) est calculée selon cette formule:
 
 ## Obéissance 📏 
 
-Chance d'obéir a un ordre/Discipline
+Un combattant à des chances de refuser d'obéir à un ordre durant le combat, plus la compétence d'obéissance est haute moins cela à de probabilité d'arriver.
+
+| Obéissance  | Chance de désobéissance |
+| ------------- | ------------- |
+| 0  | 100%  |
+| 25  | 75%  |
+| 50 | 50%  |
+| 75  | 25%  |
+| 100  | 0%  |
+
+Un bon taux d’obéissance général permet aussi d'éviter des émeutes au Ludus.
+
+# Autres statistiques
+
+En plus des 4 compétences, un gladiateur possède d'autres statistiques.
+
+## Précision
+
+Généralement à 100%, elle peut être diminuées plus ou moins définitivement par divers altérations de [statuts](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts).
+
+## Endurance
+
+Chaque combattant commence le combat avec 100% de son endurance, chaque action coûte de l'endurance (ex: l'attaque de base coûte 25/35).
+
+Il est possible de récupérer de l'endurance a chaque tour.
+
+Si l'endurance d'un combattant tombe à 0%, il sera [épuisé](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts#statuts-en-combat-seulement).
 
 # Evolution des compétences 📊 
 
