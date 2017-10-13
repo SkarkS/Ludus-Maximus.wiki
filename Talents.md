@@ -1,4 +1,4 @@
-Tout les gladiateurs disposent de maximum 4 talents qui varient en fonction de leurs classe et de leurs [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs#comp%C3%A9tences).
+Tout les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) disposent de maximum 4 talents qui varient en fonction de leurs classe et de leurs [compétences](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs#comp%C3%A9tences).
 
 # Talents généraux
 
