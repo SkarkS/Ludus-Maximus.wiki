@@ -2,7 +2,7 @@ Tout les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) 
 
 # Talents généraux
 
-C'est talents sont accessibles par toutes les classes.
+Ces talents sont accessibles par toutes les classes.
 
 ## Jet de sable
 
