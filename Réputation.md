@@ -1,8 +1,6 @@
-# Deux types de réputation 👀  :
+# Réputation du ludus 🏘
 
-## Réputation du [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus)🏘
-
-Pour que le ludus gagne en réputation plusieurs solutions sont disponibles : 
+Pour que le [ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus) gagne en réputation plusieurs solutions sont disponibles : 
 - Gagner des [combats](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat) (Plus ou moins de récompense selon l'importance du combat).
 - Des événements aléatoires peuvent rapporter de la réputation.
 - Exciter la foule afin d'avoir un beau combat.
@@ -13,9 +11,9 @@ Le ludus peut perdre en réputation suite à :
 - Un gladiateur prévu manquant pour un jeu (Blessé, fatigué, mort).
 - Un événement aléatoire.
 
-## Réputation du [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur)
+# Réputation du gladiateur ⚔️
 
-Pour qu'un gladiateur gagne en réputation il doit : 
+Pour qu'un [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) gagne en réputation il doit : 
 - Gagner des combats.
 - Exciter la foule et gagner le combat.
 - Participer à des événements aléatoires.
