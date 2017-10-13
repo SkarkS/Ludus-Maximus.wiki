@@ -44,10 +44,6 @@ La chance d'action prodigieuse (%) est calculée selon cette formule:
 
 Chance d'obéir a un ordre/Discipline
 
-## Précision 👁 
-
-Chance de Toucher
-
 # Evolution des compétences 📊 
 
 Les compétences baissent toutes au fil du temps.
