@@ -35,10 +35,10 @@ La chance d'action prodigieuse (%) est calculée selon cette formule:
 | Volonté  | Chance de prodige |
 | ------------- | ------------- |
 | 0  | 0%  |
-| 25  | 0.05%  |
-| 50 | 0.10%  |
-| 75  | 0.15%  |
-| 100  | 0.20%  |
+| 25  | 5%  |
+| 50 | 10%  |
+| 75  | 15%  |
+| 100  | 20%  |
 
 ## Obéissance 📏 
 
