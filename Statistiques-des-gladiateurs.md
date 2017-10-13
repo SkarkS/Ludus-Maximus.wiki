@@ -7,6 +7,8 @@ Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée d
 
 Les points sont répartis de telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150.
 
+Les compétences permettent d'accéder à certains [talents](https://github.com/SkarkS/Ludus-Maximus/wiki/Talents).
+
 ## Force 💪 
 
 La compétence de Force dicte le nombre de dégâts infligés et absorbés par le gladiateur selon les formules suivantes:
