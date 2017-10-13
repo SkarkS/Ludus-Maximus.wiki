@@ -5,7 +5,7 @@ Chaque gladiateur possède une liste de 5 compétences, chacune est valorisée d
 - Force et Vitesse
 - Volonté et Obéissance
 
-?? Les points sont répartis de telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150. ??
+Les points sont répartis de telle sorte que la somme des deux compétences du couple ne peux pas dépasser 150.
 
 ## Force 💪 
 
