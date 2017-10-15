@@ -17,7 +17,7 @@ L'adversaire peux esquiver le jet de sable avec les même probabilités qu'un co
 | VOL | 0  |
 | OBE  | 0  |
 
-# Mirmillon
+# Mirmillo
 
 Les talents du mirmillon sont basés sur la force pure.
 
@@ -31,3 +31,13 @@ Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois
 | VIT  | 0  |
 | VOL | 0  |
 | OBE  | 0  |
+
+# Thraex
+
+# Hoplomaque
+
+# Secutor
+
+# Retiarius
+
+# Scissor
