@@ -8,12 +8,12 @@ Un gladiateur a toujours 100PV au maximum
 
 Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
 
-- Mirmillo 🔪 🛡 
-- Thraex 🔪 🛡 
-- Hoplomaque ➖ 🛡 
-- Secutor 🔪 🛡 
-- Retiarius 🔱 
-- Scissor
+- Mirmillo 🔪 🛡 (https://fr.wikipedia.org/wiki/Mirmillon)
+- Thraex 🔪 🛡 (https://fr.wikipedia.org/wiki/Thrace_(gladiateur))
+- Hoplomaque ➖ 🛡 (https://fr.wikipedia.org/wiki/Hoplomaque)
+- Secutor 🔪 🛡 (https://fr.wikipedia.org/wiki/Secutor)
+- Retiarius 🔱 (https://fr.wikipedia.org/wiki/R%C3%A9tiaire)
+- Scissor (https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
 
 # Relations 🗣️
 
