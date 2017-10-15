@@ -12,7 +12,7 @@ Les gladiateurs commencent tous au rang de Provocator, au bout d'une victoire il
 - Thraex 🔪 🛡 
 - Hoplomaque ➖ 🛡 
 - Secutor 🔪 🛡 
-- Réitaire 🔱 
+- Retiarius 🔱 
 
 # Relations 🗣️
 
