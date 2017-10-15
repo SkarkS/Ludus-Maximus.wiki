@@ -13,7 +13,13 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Hoplomaque](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡
 - [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡
 - [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱
-- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) 
+- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
+- [Samnis](https://fr.wikipedia.org/wiki/Samnite_(gladiateur))
+- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur))
+- [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur))
+- [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire)
+- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire)
+- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re)
 
 # Relations 🗣️
 
