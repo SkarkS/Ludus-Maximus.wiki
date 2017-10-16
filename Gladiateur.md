@@ -29,12 +29,12 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪 (Thrace) (Duelliste)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) (Multi)
 - [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Multi) (Se bat aux poings et sans armure. Endurance/Lutte)
-- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 (Multi)
 
 ## Autres
 - Mercenaire Romain (Stuff de legionnaire?)
 - [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🐴 ➖
-- [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ➖ ☸️ 
+- [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ☸️ ➖
+- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🐴 🎯 (Après quelques recherche, c'est un cavalier)
 
 
 # Relations 🗣️
