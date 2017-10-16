@@ -9,10 +9,11 @@ Un gladiateur a toujours 100PV au maximum
 Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org/wiki/Provocator), au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
 
 ## Scutarii (Grands boucliers)
+
+*Viré le Samnis, trop redondant avec le Mirmillo et le Secutor*
 - [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
 - [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
-- [Samnis](https://fr.wikipedia.org/wiki/Samnite_(gladiateur)) 🔪 🛡 
 
 ## Parmatii (Petits boucliers)
 - [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🔪 🛡 
