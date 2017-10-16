@@ -21,6 +21,7 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ➖ ☸️ 
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪
+- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure)
 
 # Relations 🗣️
 
