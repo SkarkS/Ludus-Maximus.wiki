@@ -30,6 +30,7 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
 
 ## Autres
+- Mercenaire Romain (Stuff de legionnaire?)
 - [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🐴 ➖
 - [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ➖ ☸️ 
 
