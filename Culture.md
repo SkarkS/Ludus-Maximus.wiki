@@ -1,4 +1,4 @@
-Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) ont tous une culture attribuée selon la façon dont on l'a obtenu.
+Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) ont tous une culture attribuée selon le [marchand](https://github.com/SkarkS/Ludus-Maximus/wiki/March%C3%A9) chez qui il a été obtenu.
 
 Il existe 6 cultures :
 - Gaulois
