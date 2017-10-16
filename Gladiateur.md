@@ -26,9 +26,9 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 ## Gladiateurs rares
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪
 - [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure)
+- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
 
 ## Autres
-- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
 - [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🐴 ➖
 - [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ➖ ☸️ 
 
