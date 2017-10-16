@@ -12,7 +12,6 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 
 *Viré le Samnis, trop redondant avec le Mirmillo et le Secutor*
 - [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡
-- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
 - [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
 
 ## Parmatii (Petits boucliers)
@@ -24,6 +23,7 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Il se bat avec un fucking lasso)
 
 ## Gladiateurs rares
+- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪 (Duelliste)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
 - [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure. Endurance/Lutte)
