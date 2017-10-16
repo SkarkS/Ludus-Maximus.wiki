@@ -12,7 +12,8 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🔪 🛡 
 - [Hoplomaque](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 
 - [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
-- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 
+- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱
+- [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Il se bat avec un fucking lasso)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
 - [Samnis](https://fr.wikipedia.org/wiki/Samnite_(gladiateur)) 🔪 🛡 
 - [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
