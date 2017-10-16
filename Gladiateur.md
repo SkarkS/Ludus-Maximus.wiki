@@ -24,9 +24,9 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Il se bat avec un fucking lasso)
 
 ## Gladiateurs rares
-- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪
+- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪 (Duelliste)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
-- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure)
+- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure. Endurance/Lutte)
 - [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
 
 ## Autres
