@@ -11,23 +11,23 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 ## Scutarii (Grands boucliers)
 
 *Viré le Samnis, trop redondant avec le Mirmillo et le Secutor*
-- [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡
-- [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
+- [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡 (Gaulois)
+- [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 (Multi)
 
 ## Parmatii (Petits boucliers)
-- [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🔪 🛡 
-- [Hoplomachus](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 
+- [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🔪 🛡 (Thrace)
+- [Hoplomachus](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 (Multi)
 
 ## Nudii (Pas de bouclier)
-- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱
-- [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Il se bat avec un fucking lasso)
+- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 (Multi)
+- [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Multi) (Il se bat avec un fucking lasso)
 
 ## Gladiateurs rares
-- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
-- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪 (Duelliste)
-- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
-- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure. Endurance/Lutte)
-- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
+- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪 (Gaulois)
+- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪 (Thrace) (Duelliste)
+- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) (Multi)
+- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Multi) (Se bat aux poings et sans armure. Endurance/Lutte)
+- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 (Multi)
 
 ## Autres
 - Mercenaire Romain (Stuff de legionnaire?)
