@@ -8,20 +8,30 @@ Un gladiateur a toujours 100PV au maximum
 
 Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org/wiki/Provocator), au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
 
-- [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡 
+## Scutarii (Grands boucliers)
+- [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡
+- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
+- [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
+- [Samnis](https://fr.wikipedia.org/wiki/Samnite_(gladiateur)) 🔪 🛡 
+
+## Parmatii (Petits boucliers)
 - [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🔪 🛡 
 - [Hoplomachus](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 
-- [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 
+
+## Nudii (Pas de bouclier)
 - [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱
 - [Laquearius](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Laquearius) (Il se bat avec un fucking lasso)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur))
-- [Samnis](https://fr.wikipedia.org/wiki/Samnite_(gladiateur)) 🔪 🛡 
+
+## Gladiateurs rares
+- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪
+- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure)
+
+## Autres
 - [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏹 
 - [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🐴 ➖
 - [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ➖ ☸️ 
-- [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪
-- [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) 🔪 🔪
-- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) (Se bat aux poings et sans armure)
+
 
 # Relations 🗣️
 
