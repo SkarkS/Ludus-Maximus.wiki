@@ -4,7 +4,7 @@ Il est fermé la nuit. 🌙
 
 Les marchands d'esclaves sont en ville pour une durée limitée et leur venue est annoncée dans le calendrier.
 
-# Plusieurs types d'esclaves 🎏 
+# Marchands 🎏 
 
 Les marchands ne fournissent pas tous des esclaves de la même [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture) : 
 
