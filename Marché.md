@@ -1,12 +1,10 @@
-Le marché est fermé la nuit. 🌙 
+Le marché est l'endroit ou le joueur peux acheter les esclaves qui deviendront ses [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur).
 
-La monnaie utilisée est le denier.
-
-# Marché aux esclaves ⛓ 
+Il est fermé la nuit. 🌙 
 
 Les marchands d'esclaves sont en ville pour une durée limitée et leur venue est annoncée dans le calendrier.
 
-## Plusieurs types d'esclaves 🎏 
+# Plusieurs types d'esclaves 🎏 
 
 Les marchands ne fournissent pas tous des esclaves de la même [culture](https://github.com/SkarkS/Ludus-Maximus/wiki/Culture) : 
 
