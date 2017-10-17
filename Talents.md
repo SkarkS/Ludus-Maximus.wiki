@@ -40,4 +40,26 @@ Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois
 
 # Retiarius
 
+## Lancé de filet
+
+Le Retiarius lance son filet sur son adversaire, réduisant fortement sa vitesse et sa précision.
+
+|  Compétence | Minimum nécessaire |
+| ------------- | ------------- |
+| FOR  | 10  |
+| VIT  | 40  |
+| VOL | 0  |
+| OBE  | 0  |
+
+## Coup de trident
+
+Le Retiarius donne un coup de trident à son adversaire.
+
+|  Compétence | Minimum nécessaire |
+| ------------- | ------------- |
+| FOR  | 20  |
+| VIT  | 30  |
+| VOL | 0  |
+| OBE  | 0  |
+
 # Scissor
