@@ -12,15 +12,19 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 
 ## Scutarii (Grands boucliers)
 
-*Viré le Samnis, trop redondant avec le Mirmillo et le Secutor*
+*Défensif, compte beaucoup sur sa force pure et son bouclier*
 - [Mirmillo](https://fr.wikipedia.org/wiki/Mirmillon) 🔪 🛡 (Gaulois)
 - [Secutor](https://fr.wikipedia.org/wiki/Secutor) 🔪 🛡 (Multi)
 
 ## Parmatii (Petits boucliers)
+
+*Plus offensif, compte aussi bien sur sa vitesse que sur sa force*
 - [Thraex](https://fr.wikipedia.org/wiki/Thrace_(gladiateur)) 🗡️ 🛡 (Thrace)
 - [Hoplomachus](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 (Multi)
 
 ## Nudii (Pas de bouclier)
+
+*N'ayant aucune défense, il compte surtout sur sa vitesse et ses talents*
 - [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 [Filet] (Multi)
 - [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi/Syrien??)
 
