@@ -22,7 +22,7 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 
 ## Nudii (Pas de bouclier)
 - [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 [Filet] (Multi)
-- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi)
+- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi/Syrien??)
 
 ## Gladiateurs rares
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪 (Gaulois) (Tank)
