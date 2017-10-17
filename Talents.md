@@ -68,6 +68,17 @@ Le Retiarius donne un coup de trident à son adversaire.
 
 # Dimachaerus
 
+## Avalanche de lames
+
+Le Dimachaerus fait tomber une avalanche de lames sur son adversaire.
+
+|  Compétence | Minimum nécessaire |
+| ------------- | ------------- |
+| FOR  | 25  |
+| VIT  | 65  |
+| VOL | 65  |
+| OBE  | 0  |
+
 # Cestus
 
 # Scissor
