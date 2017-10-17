@@ -11,7 +11,7 @@ Les jeux "menstruatae" (Mensuels).
 Payent normalement, un défi pour des gladiateurs des plus communs.
 
 ## Par an :
-Les jeux "pilae" (Championnat)
+Les jeux "pilae" (Championnat).
 Payent fortement, les champions y sont présents.
 
 # Jeux exceptionnels
