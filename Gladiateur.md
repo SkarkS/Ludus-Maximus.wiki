@@ -21,21 +21,20 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 - [Hoplomachus](https://fr.wikipedia.org/wiki/Hoplomaque) ➖ 🛡 (Multi)
 
 ## Nudii (Pas de bouclier)
-- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 (Multi)
-- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ (Multi) (Il se bat avec un fucking lasso)
+- [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 [Filet] (Multi)
+- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi)
 
 ## Gladiateurs rares
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪 (Gaulois)
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) ⚔️ (Thrace) (Duelliste)
 - [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) ✂️ (Multi)
-- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) ✊ (Multi) (Se bat aux poings et sans armure. Endurance/Lutte)
+- [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) 🥊 (Multi) (Endurance/Lutte)
 
 ## Autres
 - Mercenaire Romain (Stuff de legionnaire?)
-- [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🐴 ➖
-- [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) ☸️ ➖
-- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🐴 🏹 (Après quelques recherche, c'est un cavalier)
-
+- [Equites](https://fr.wikipedia.org/wiki/Equites_(gladiateur)) 🏇 ➖
+- [Sagittarius](https://fr.wikipedia.org/wiki/Sagittarius_(gladiateur)) 🏇 🏹 (Après quelques recherche, c'est un cavalier)
+- [Essedarius](https://fr.wikipedia.org/wiki/Ess%C3%A9daire) 🐎 🚃 ➖
 
 # Relations 🗣️
 
