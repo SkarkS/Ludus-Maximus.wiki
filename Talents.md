@@ -32,11 +32,11 @@ Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois
 | VOL | 0  |
 | OBE  | 0  |
 
+# Secutor
+
 # Thraex
 
-# Hoplomaque
-
-# Secutor
+# Hoplomachus
 
 # Retiarius
 
@@ -61,5 +61,13 @@ Le Retiarius donne un coup de trident à son adversaire.
 | VIT  | 30  |
 | VOL | 0  |
 | OBE  | 0  |
+
+# Laquearius
+
+# Crupellarius
+
+# Dimachaerus
+
+# Cestus
 
 # Scissor
