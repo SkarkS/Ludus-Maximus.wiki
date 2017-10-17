@@ -6,11 +6,8 @@ Plus un gladiateur a de victoires avant d'être nommé Doctor et plus il augment
 
 Le Doctor buff aussi la montée d'une [compétence](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) particulière à l'entrainement selon sa classe.
 
-- Mirmillion -> Force 💪 
-- Thraex -> Vitesse
-- Hoplomaque -> Précision et Vitesse
-- Secutor -> Force et Vitesse
-- Réitaire -> Précision 👁 
+- Mirmillio, Secutor  -> Force 💪 
+- Thraex, Hoplomachus -> Vitesse
 
 # Temps d'activation ⏳ 
 
