@@ -1,3 +1,24 @@
+# Idée
+
+Tout gladiateur a 2 (ou 3 faut voir) PA par tour.
+
+La plupart des talents coûtent le max de PA, et se mettre en position défensive fini le tour, peu importe le nombre de PA restant.
+
+Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépends de l'arme utilisée**. Exemple:
+- Le glaive des scutarii coûte 2 PA (une attaque par tour)
+- La dague/lance/trident des parmatii/nudii coute 1 PA (2 attaques par tour ou moyen de se mettre en defense après une attaque)
+
+Je propose l'ajout de 2 stats: Resilience et Esquive.
+
+Elle ne sont pas modifiable directement par le joueur, mais sont calculées par divers facteur, principalement:
+- Une compétence (Force/Vitesse)
+- Un bonus de classe
+
+De ce fait un Mirmillo ou un Crupellarius aura naturellement plus de resilience et aura un grand désavantage d'esquive face a un Thraex ou un Retiarius, le forcant ainsi a jouer défensivement et en longueur.
+
+Peut être faire un système de defense en deux temps. Avec 2 position de défense: Garde au bouclier et position d'esquive.
+Les deux ne boosterais que leurs statistiques respectives. A voir.... (en vrai ca serait qu utile au parmatii qui ont et un shield et de l'esquive...)
+
 # Système de combat ⚔️ 
 
 Les combat se déroulent au tour par tour, chaque gladiateur a accès à une attaque de base et 4 attaques spéciales en fonction de leur classe.
