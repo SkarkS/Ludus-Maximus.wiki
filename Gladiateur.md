@@ -31,7 +31,7 @@ Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org
 ## Gladiateurs rares
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪 (Gaulois) (Tank)
 - [Dimachaerus](https://fr.wikipedia.org/wiki/Dimach%C3%A8re) ⚔️ (Thrace) (Duelliste)
-- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) ✂️ (Multi) (Secutor plus aggressif ??Berserker??)
+- [Scissor](https://fr.wikipedia.org/wiki/Scissor_(gladiateur)) 🔪 ✂️ (Multi) (Secutor plus aggressif ??Berserker??)
 - [Cestus](https://en.wikipedia.org/wiki/List_of_Roman_gladiator_types#Cestus) 🥊 (Multi) (Endurance/Lutte)
 
 ## Autres
