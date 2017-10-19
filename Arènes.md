@@ -2,6 +2,8 @@
 
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
 
+//Est ce qu on fais en sorte que les petits combats soient réservés aux Provocators? ou on laisse accessible a tout le monde?
+
 ## Quotidien : 
 
 Les jeux "Ferox"
