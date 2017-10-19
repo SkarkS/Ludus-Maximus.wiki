@@ -1,4 +1,4 @@
-Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur).
+Le Ludus est la caserne des [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur), c'est la base d'opérations du joueur.
 
 # Chambres 🏘 
 
