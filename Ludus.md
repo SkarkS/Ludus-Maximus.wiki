@@ -16,7 +16,7 @@ Plus un gladiateur reste dans la chambre,????? plus il est méprisé des autres.
 
 // Il pourrait aussi être respecté pour ça ? Si il est champion en général on le respecte.
 
-//Oué mais oublie pas que tu peux mettre n'importe quel connard dans cette chambre, ca en fait pas un champion d'office. Le champion aura automatiquement une meilleure reputation selon son nb de victoire, nan?
+//Oué mais oublie pas que tu peux mettre n'importe quel connard dans cette chambre, ca en fait pas un champion d'office. Le champion aura automatiquement une meilleure reputation selon son nb de victoire, nan? Genre on pourrait faire en sorte qu'il est méprisé que si il a déjà moins de 60 de relations avec les autres. Si le mec déteste les gaulois, il va pas commencé a en aimer un parce qu'il crèche mieux que lui, non?
 
 ## Dortoir 🛏️
 
