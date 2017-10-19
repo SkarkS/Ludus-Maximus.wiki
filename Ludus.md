@@ -2,7 +2,7 @@ Le Ludus est la base d'opération du joueur, c'est ici que résident les [gladia
 
 # Chambres 🏘 
 
-Il est possible d'attribuer des chambres aux différents gladiateurs, il existe 3 types de chambres : 
+Il est possible d'attribuer chaque gladiateur à l'un des 3 types de chambres disponible: 
 
 ## Chambre de champion 🏅
 
@@ -12,7 +12,11 @@ Elle permet de freiner complètement la baisse de [compétences](https://github.
 
 Le nombre de places est augmenté avec l'évolution du Ludus.
 
-Plus un gladiateur reste dans la chambre,????? plus il est méprisé des autres. ????? // Il pourrait aussi être respecté pour ça ? Si il est champion en général on le respecte.
+Plus un gladiateur reste dans la chambre,????? plus il est méprisé des autres. ?????
+
+// Il pourrait aussi être respecté pour ça ? Si il est champion en général on le respecte.
+
+//Oué mais oublie pas que tu peux mettre n'importe quel connard dans cette chambre, ca en fait pas un champion d'office. Le champion aura automatiquement une meilleure reputation selon son nb de victoire, nan?
 
 ## Dortoir 🛏️
 
