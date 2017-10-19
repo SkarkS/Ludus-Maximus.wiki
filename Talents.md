@@ -40,7 +40,7 @@ Le coup puissant est quitte ou double. Deux fois plus de dégâts mais deux fois
 
 # Retiarius
 
-## Lancé de filet
+## Lancer de filet
 
 Le Retiarius lance son filet sur son adversaire, réduisant fortement sa vitesse et sa précision.
 
@@ -52,6 +52,8 @@ Le Retiarius lance son filet sur son adversaire, réduisant fortement sa vitesse
 | OBE  | 0  |
 
 ## Coup de trident
+
+//Bro, le trident c est son arme, si c'est un talent, c'est quoi son attaque normale?
 
 Le Retiarius donne un coup de trident à son adversaire.
 
