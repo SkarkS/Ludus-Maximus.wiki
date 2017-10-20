@@ -2,6 +2,8 @@
 
 Chaque [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) possède une liste de 4 compétences, chacune est valorisée de 0 à 100.
 
+Le joueur peut directement modifier les compétences d'un gladiateur au travers de divers [entraînements](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus#entra%C3%AEnement-).
+
 Ces 4 compétences fonctionnent par couple:
 - Force et Vitesse
 - Volonté et Obéissance
@@ -57,9 +59,21 @@ Un combattant à des chances de refuser d'obéir à un ordre durant le combat, p
 
 Un bon taux d’obéissance général permet aussi d'éviter des émeutes au Ludus.
 
-# Autres statistiques
+# Attributs
 
-En plus des 4 compétences, un gladiateur possède d'autres statistiques.
+En plus des 4 compétences, un gladiateur possède d'autres statistiques appelées attributs.
+
+## Resilience
+
+Représente le pourcentage de dégâts absorbés par le joueur.
+
+Elle est calculée grâce à la compétence de Force et à un taux fixe de classe.
+
+## Esquive
+
+Représente le pourcentage de chances d'esquiver une attaque ennemie.
+
+Elle est calculée grâce à la compétence de Vitesse et à un taux fixe de classe.
 
 ## Précision
 
@@ -71,6 +85,8 @@ Chaque combattant commence le combat avec 100% de son endurance, chaque action c
 
 Il est possible de récupérer de l'endurance a chaque tour.
 
+Mettre un gladiateur en position défensive lui permet de récupérer une portion d'Endurance beaucoup plus significative.
+
 Si l'endurance d'un combattant tombe à 0%, il sera [épuisé](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts#statuts-en-combat-seulement).
 
 # Evolution des compétences 📊 
@@ -81,4 +97,4 @@ Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Max
 
 ## Moyens de freiner la baisse de compétence
 
-Il est possible de freiner la baisse des compétences en affectant le gladiateur a un meilleur [logement](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus#Chambres)
+Il est possible de freiner la baisse des compétences en affectant le gladiateur a un meilleur [logement](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus#Chambres).
