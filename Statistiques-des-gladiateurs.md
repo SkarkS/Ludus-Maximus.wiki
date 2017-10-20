@@ -26,11 +26,11 @@ La compétence de Force dicte le nombre de dégâts infligés et absorbés par l
 | 75  | 94  | 38%  |
 | 100  | 125  | 50%  |
 
-## Vitesse 🏃‍♂️
+## Vitesse 🏃
 
 La compétence de frappe décide quel gladiateur frappe en premier. Elle décide aussi du taux d'esquive et du ????? nombre d'actions par tour. ?????
 
-## Volonté 🧠
+## Volonté 💭
 
 La compétence de Volonté influe sur le taux de chance des actions prodigieuses (Coups critiques, survie à un coup mortel, etc...). Elle impacte aussi le temps de guérison et de récupération entre les combats.
 
