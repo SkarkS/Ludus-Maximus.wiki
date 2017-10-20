@@ -8,7 +8,8 @@ Un gladiateur a toujours 100PV au maximum
 
 De base, seul le Mirmillo, le Thraex et le Retiarius sont disponible, il faut débloquer les autres classes au fil du jeu.
 
-Les gladiateurs commencent tous au rang de [Provocator](https://fr.wikipedia.org/wiki/Provocator), au bout d'une victoire ils peuvent prendre l'une des classes suivantes:
+Le premier combat des gladiateurs se fait au rang de tiro, ce n'est pas une armature, c'est juste un titre.
+Après ce premier combat ils deviennent [Provocator](https://fr.wikipedia.org/wiki/Provocator), au bout de 2 victoires ils peuvent prendre l'une des classes suivantes:
 
 ## Scutarii (Grands boucliers)
 
