@@ -14,21 +14,11 @@ Les compétences permettent d'accéder à certains [talents](https://github.com/
 
 ## Force 💪 
 
-La compétence de Force dicte le nombre de dégâts infligés et absorbés par le gladiateur selon les formules suivantes:
-- Dégâts infligés = FRC * 1,25
-- Dégâts absorbés (%) = FRC / 2 
-
-| Force  | Dégâts infligés | Dégâts absorbés |
-| ------------- | ------------- | ------------- |
-| 0  | 1  | 0%  |
-| 25  | 31  | 13%  |
-| 50 | 63  | 25%  |
-| 75  | 94  | 38%  |
-| 100  | 125  | 50%  |
+La compétence de Force impacte l'attribut de resilience ainsi que les dégâts infligés.
 
 ## Vitesse 🏃
 
-La compétence de frappe décide quel gladiateur frappe en premier. Elle décide aussi du taux d'esquive et du ????? nombre d'actions par tour. ?????
+La compétence de frappe décide quel gladiateur frappe en premier. Elle impacte l'attribut d'esquive ainsi que le coût en endurance d'une attaque.
 
 ## Volonté 💭
 
