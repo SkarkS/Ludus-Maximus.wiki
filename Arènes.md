@@ -3,6 +3,7 @@
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
 
 //Est ce qu on fais en sorte que les petits combats soient réservés aux Provocators? ou on laisse accessible a tout le monde?
+// Je pense qu'il faudrait faire par rapport à la réputation
 
 ## Quotidien : 
 
