@@ -1,3 +1,9 @@
+# Jeux sine missione
+
+Les jeux dits sine missione sont des combats à mort, c'est à dire que le vaincu mourra dans tout les cas.
+
+// INTERDITS DEPUIS L'AN 27 DONC C'EST MORT
+
 # Jeux communs
 
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
