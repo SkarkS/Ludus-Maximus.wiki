@@ -4,6 +4,10 @@ Les jeux dits sine missione sont des combats à mort, c'est à dire que le vainc
 
 // INTERDITS DEPUIS L'AN 27 DONC C'EST MORT
 
+# Bestiaire 
+
+Gladiateur combattant des bêtes sauvages.
+
 # Jeux communs
 
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
