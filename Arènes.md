@@ -6,6 +6,8 @@ Gladiateur combattant des bêtes sauvages.
 
 //Genre les mecs qui se battent contres des bêtes, c'est soit pour être exécuté, soit des Venators, qui sont des mecs volontaires que ça fait kiffer de butter des lions
 
+//OU ALORS, ce qu'on fait c'est que tu peux envoyer un gladiateur se taper un bestiarii en indépendant. En mode sans son armatura, et du coup c'est hyper dangereux vu que le mec peux ce faire estropier de dingue, mais ca peux t'aider à arrondir tes fins de mois en cas de situation difficile. A voir...
+
 # Jeux communs
 
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
