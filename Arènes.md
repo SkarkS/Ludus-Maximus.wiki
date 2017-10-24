@@ -8,6 +8,8 @@ Les jeux dits sine missione sont des combats à mort, c'est à dire que le vainc
 
 Gladiateur combattant des bêtes sauvages.
 
+//Mec le bestiaire c est pas des gladiateurs, c est des mecs a part (on va pas envoyer un retiaire vs un lion)
+
 # Jeux communs
 
 La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
