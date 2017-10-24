@@ -1,14 +1,10 @@
-# Jeux sine missione
-
-Les jeux dits sine missione sont des combats à mort, c'est à dire que le vaincu mourra dans tout les cas.
-
-// INTERDITS DEPUIS L'AN 27 DONC C'EST MORT
-
 # Bestiaire 
 
 Gladiateur combattant des bêtes sauvages.
 
-//Mec le bestiaire c est pas des gladiateurs, c est des mecs a part (on va pas envoyer un retiaire vs un lion)
+//Mec le bestiaire c'est pas des gladiateurs, c'est des mecs a part. Gladiator, ça veux littéralement dire "mec qui se bat contre un autre mec" (on va pas envoyer un retiaire vs un lion)
+
+//Genre les mecs qui se battent contres des bêtes, c'est soit pour être exécuté, soit des Venators, qui sont des mecs volontaires que ça fait kiffer de butter des lions
 
 # Jeux communs
 
