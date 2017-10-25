@@ -1,3 +1,13 @@
+# Idée
+
+## Forgeron
+
+Vu que les armaturas sont très liées aux armes et à leurs stats. Et si on faisait en sorte que pour débloquer une armatura il fallait développer son stuff chez un forgeron. On peux imaginer avoir comme des arbres de recherches qui représenterais les différentes categories d'armes et les conditions pour les débloquer (argent + défis?).
+
+On pourrait même avoir des upgrades pour les armes qu'on à déjà, qui s'installerais universellement sur tout les gladiateurs qui utilisent cette arme (genre si tu développe le glaive mk.2 ca le donne automatiquement a tout les gladiateurs qui utilisent un déjà un glaive, comme le mirmillo et secutor). Comme ca on a le coté upgrade tout en évitant le micromanagement de chaque unité... A voir...
+
+# Ludus
+
 Le Ludus est la caserne des [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur), c'est la base d'opérations du joueur.
 
 # Chambres 🏘 
