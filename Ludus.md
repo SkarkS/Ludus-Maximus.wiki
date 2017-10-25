@@ -6,6 +6,8 @@ Vu que les armaturas sont très liées aux armes et à leurs stats. Et si on fai
 
 On pourrait même avoir des upgrades pour les armes qu'on à déjà, qui s'installerais universellement sur tout les gladiateurs qui utilisent cette arme (genre si tu développe le glaive mk.2 ca le donne automatiquement a tout les gladiateurs qui utilisent un déjà un glaive, comme le mirmillo et secutor). Comme ca on a le coté upgrade tout en évitant le micromanagement de chaque unité... A voir...
 
+Oue mais du coup le rétiaire il a qu'un trident et améliorer le trident ça le fera que pour lui
+
 # Ludus
 
 Le Ludus est la caserne des [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur), c'est la base d'opérations du joueur.
