@@ -1,13 +1,5 @@
 Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) ont tous une culture attribuée selon le [marchand](https://github.com/SkarkS/Ludus-Maximus/wiki/March%C3%A9) chez qui il a été obtenu.
 
-Il existe 6 cultures :
-- Gaulois
-- Thraces
-- Syriens
-- Germains
-- Africains
-- Romains
-
 # Prénoms
 
 Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tirés aléatoirement d'une liste en fonction de leur culture.
