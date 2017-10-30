@@ -15,7 +15,7 @@ L'entraînement a un prix de base pour le premier jour, par exemple 120, les jou
 
 Ainsi si un laniste annule l'entraînement d'un gladiateur alors que d'autres jours d'entraînements étaient prévus, il ne sera remboursé que pour les jours restants.
 
-EXEMPLE : 
+**EXEMPLES : **
 - Le laniste envoie gladiateur1 s'entraîner à la force pour 4 jours. Si gladiateur1 **n'est pas fatigué** au bout des 4 jours il aura fini son entraînement sans problème. Le joueur aura payé 120 + 55 * 3, donc 285, soit **71,25/jour**.
 - Le laniste envoie gladiateur2 s'entraîner à la force pour 4 jours. Si gladiateur2 **est fatigué** au bout du 3 ème jour, son entraînement se terminera prématurément et il sera en état de **fatigue extrême**. Le joueur aura payé 120 + 55 * 2, donc 230, soit **76,66/jour**.
 - Le laniste envoie gladiateur3 s'entraîner à la force pour 4 jours. Si gladiateur3 est **retiré de l'entraînement** par le laniste au bout du 2 ème jour, son entraînement se terminera prématurément. Le joueur aura payé 120 + 55, donc 175, soit **87.50/jour**.
