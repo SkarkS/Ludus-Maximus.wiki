@@ -20,6 +20,9 @@ EXEMPLES :
 - Le laniste envoie gladiateur2 s'entraîner à la force pour 4 jours. Si gladiateur2 **est fatigué** au bout du 3 ème jour, son entraînement se terminera prématurément et il sera en état de **fatigue extrême**. Le joueur aura payé 120 + 55 * 2, donc 230, soit **76,66/jour**.
 - Le laniste envoie gladiateur3 s'entraîner à la force pour 4 jours. Si gladiateur3 est **retiré de l'entraînement** par le laniste au bout du 2 ème jour, son entraînement se terminera prématurément. Le joueur aura payé 120 + 55, donc 175, soit **87.50/jour**.
 
+_IDEE : Plus le gladiateur passe de jours à l'entraînement moins ces jours sont chers. Sur 4 jours : 120, 55, 45, 35._
+_Ainsi on force le joueur a prévoir de grandes plages d'entraînement ce qui peut être gênant en cas d'imprévu._
+
 # Orgie 🍻 
 
 Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs.
