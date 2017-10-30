@@ -1,8 +1,6 @@
-# Idée
-
 ## Points d'action
 
-Tout gladiateur a 2 (ou 3 faut voir) PA par tour.
+Tout gladiateur a 2 PA par tour.
 
 La plupart des talents coûtent le max de PA, et se mettre en position défensive fini le tour, peu importe le nombre de PA restant.
 
@@ -12,18 +10,17 @@ Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépen
 
 ## Nouvelles stats
 
-Je propose l'ajout de 2 stats: Resilience et Esquive.
+Je propose l'ajout de 2 stats: Résilience et Esquive.
 
 Elle ne sont pas modifiable directement par le joueur, mais sont calculées par divers facteur, principalement:
 - Une compétence (Force/Vitesse)
 - Un bonus de classe
 
-De ce fait un Mirmillo ou un Crupellarius aura naturellement plus de resilience et aura un grand désavantage d'esquive face a un Thraex ou un Retiarius, le forcant ainsi a jouer défensivement et en longueur.
+De ce fait un Mirmillo ou un Crupellarius aura naturellement plus de résilience et aura un grand désavantage d'esquive face a un Thraex ou un Retiarius, le forcant ainsi a jouer défensivement et en longueur.
 
-## Défense?
+## Défense
 
-Peut être faire un système de defense en deux temps. Avec 2 position de défense: Garde au bouclier et position d'esquive.
-Les deux ne boosterais que leurs statistiques respectives. A voir.... (en vrai ca serait qu utile au parmatii qui ont et un shield et de l'esquive...)
+
 
 ## Attaque 
 
