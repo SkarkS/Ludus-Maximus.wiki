@@ -7,7 +7,18 @@ Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières
 - Entraînement de Force
 - Entraînement de Vitesse
 
-La mise en place d'un entraînement pour un gladiateur lui demandera un certain nombre de points de fatigue, un certain nombre de jours, de l'argent et de la volonté.
+La mise en place d'un entraînement pour un gladiateur lui demandera un certain nombre de jours (fixé par le laniste), de l'argent, de la volonté et de la fatigue.
+
+Les gains de points et le prix en argent, volonté et fatigue est proportionnel au temps d'entraînement prévu pour le gladiateur.
+
+L'entraînement a un prix de base pour le premier jour, par exemple 120, les jours suivants coûtent moins cher car l'équipement est déjà en place pour le gladiateur, par exemple 55.
+
+Ainsi si un laniste annule l'entraînement d'un gladiateur alors que d'autres jours d'entraînements étaient prévus, il ne sera remboursé que pour les jours restants.
+
+EXEMPLE : 
+- Le laniste envoie gladiateur1 s'entraîner à la force pour 4 jours. Si gladiateur1 **n'est pas fatigué** au bout des 4 jours il aura fini son entraînement sans problème. Le joueur aura payé 120 + 55 * 3, donc 285, soit 71,25/jour.
+- Le laniste envoie gladiateur2 s'entraîner à la force pour 4 jours. Si gladiateur2 **est fatigué** au bout du 3 ème jour, son entraînement se terminera prématurément et il sera en état de fatigue extrême. Le joueur aura payé 120 + 55 * 2, donc 230, soit 76,66/jour.
+- Le laniste envoie gladiateur3 s'entraîner à la force pour 4 jours. Si gladiateur3 est retiré de l'entraînement par le laniste au bout du 2 ème jour, son entraînement se terminera prématurément. Le joueur aura payé 120 + 55, donc 175, soit 87.50/jour.
 
 # Orgie 🍻 
 
