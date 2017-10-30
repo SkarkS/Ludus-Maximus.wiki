@@ -1,7 +1,8 @@
-# Ludus Cafardus
+# Ludus Carfardus
 
-Ludus Maximus est un jeu de gestion de Ludus disponible sur Windows et développé par 2 étudiants à l'aide de Unity.
-Le joueur incarnera un laniste qui devra gérer son Ludus au fil des années.
+Ludus Carfardus est un jeu de gestion de Ludus disponible sur Windows et développé par 2 étudiants à l'aide de Unity.
+Le joueur incarnera un laniste terrien sur mars qui devra tout faire pour retourner chez lui.
+[Scénario](https://github.com/SkarkS/Ludus-Maximus/wiki/Sc%C3%A9nario)
 
 ## [Système de jeu](https://github.com/SkarkS/Ludus-Maximus/wiki/Syst%C3%A8me-de-jeu) ⚙️
 
