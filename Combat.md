@@ -1,13 +1,3 @@
-## Points d'action
-
-Tout gladiateur a 2 PA par tour.
-
-La plupart des talents coûtent le max de PA, et se mettre en position défensive fini le tour, peu importe le nombre de PA restant.
-
-Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépends de l'arme utilisée**. Exemple:
-- Le glaive des scutarii coûte 2 PA (une attaque par tour)
-- La dague/lance/trident des parmatii/nudii coute 1 PA (2 attaques par tour ou moyen de se mettre en defense après une attaque)
-
 ## Nouvelles stats
 
 Je propose l'ajout de 2 stats: Résilience et Esquive.
@@ -18,13 +8,11 @@ Elle ne sont pas modifiable directement par le joueur, mais sont calculées par 
 
 De ce fait un Mirmillo ou un Crupellarius aura naturellement plus de résilience et aura un grand désavantage d'esquive face a un Thraex ou un Retiarius, le forcant ainsi a jouer défensivement et en longueur.
 
-## Défense
+Défense :
 
+Un bouton de position défensive sera mis en place. Selon la classe du gladiateur un multiplicateur plus ou moins fort sera appliqué à son esquive et sa résilience.
 
-
-## Attaque 
-
-Nouvelle idée pour calculer les dégâts:
+Calcul des dégâts :
 
 Une formule qui prendrait en compte 2 nouvelles stats pour chaque arme
 - Un nombre de dégâts de base
@@ -34,13 +22,24 @@ Ainsi on pourrait avoir un gladius de Mirmillo qui a pas beaucoup de dégâts de
 
 En face tu aurais une dague de Thraex qui a des bons dégâts de bases mais pas beaucoup de multiplicateur Force, du coup t'es pas vraiment encouragé a monter la Force et si tu veux faire mal, vaut mieux bien te servir de tes deux attaques par tour.
 
-Et pourquoi pas utiliser le meme genre de formule pour calculer le coût en Endurance d'une attaque? (Mais en fonction de la vitesse/Ou alors juste un taux fixe par arme? Mais du coup ça encourage pas de monter de stats...)
+Même genre de formule pour calculer le coût en Endurance d'une attaque.
+En fonction de la vitesse la maniabilité d'une arme est plus ou moins facile.
  
 # Système de combat ⚔️ 
 
 Les combat se déroulent au tour par tour, chaque gladiateur a accès à une attaque de base et 4 attaques spéciales en fonction de leur classe.
 
 Un système de fatigue est mis en place, les attaques ont un coût en endurance et le gladiateur reprend de l'endurance à chaque tour.
+
+## Points d'action
+
+Tout gladiateur a 2 PA par tour.
+
+La plupart des talents coûtent le max de PA, et se mettre en position défensive fini le tour, peu importe le nombre de PA restant.
+
+Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépends de l'arme utilisée**. Exemple:
+- Le glaive des scutarii coûte 2 PA (une attaque par tour)
+- La dague/lance/trident des parmatii/nudii coute 1 PA (2 attaques par tour ou moyen de se mettre en defense après une attaque)
 
 # Foule 👏👏👏 
 
