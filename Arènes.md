@@ -1,38 +1,7 @@
-# Jeux communs
+Les jeux sont prévus à des dates aléatoires selon les éditors (Organisateurs des jeux).
 
-La majorité des jeux sont des jeux prévus à une date fixe et répétitive. _(Exemple : Tout les ans, mois, semaines)_
+Il y'aura plusieurs types d'éditors qui auront un comportement d'organisation différent.
+Exemple : 1 événement rare payant très bien mais avec des combats sine missione ...
 
-//Est ce qu on fais en sorte que les petits combats soient réservés aux Provocators? ou on laisse accessible a tout le monde?
-// Je pense qu'il faudrait faire par rapport à la réputation
-
-## Quotidien : 
-
-Les jeux "Ferox"
-
-## Hebdomadaire : 
-
-Les jeux "Inter populus" (Au milieu du peuple).
-
-Payent faiblement. 💰
-
-Peut être un bon point de départ pour les nouveaux gladiateurs.
- 
-## Mensuel : 
-
-Les jeux "Menstruatae" (Mensuels).
-
-Payent normalement. 💰💰
-
-Toutes sortes de gladiateurs peuvent y apparaître.
-
-## Annuel : 🏆
-
-Les jeux "Pilae" (Championnat).
-
-Payent fortement. 💰💰💰
-
-Les champions y sont présents. 👑
-
-# Jeux exceptionnels
-
-Des [événements aléatoires](https://github.com/SkarkS/Ludus-Maximus/wiki/Syst%C3%A8me-de-jeu) pourront être des invitations à des jeux.
+# Combats inter populus
+Tous les dimanches un combat interpopulus est organisé au milieu de la rue, ce sont des combats de bas niveau, la paye est proportionnelle, les combats sont sine missione (Mort obligatoire).
