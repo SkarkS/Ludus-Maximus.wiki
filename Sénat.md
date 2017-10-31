@@ -1,6 +1,6 @@
 # Rangs
 
-Le joueur peut gravir des échelons politiques, le but de cette ascension est d'avoir accès à de meilleures [arènes](https://github.com/SkarkS/Ludus-Maximus/wiki/Ar%C3%A8nes) et à de nouvelles améliorations du [Ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus).
+Le joueur peut gravir des échelons politiques, le but de cette ascension est d'avoir accès à d'autres editors et à faire grandir le [Ludus](https://github.com/SkarkS/Ludus-Maximus/wiki/Ludus).
 
 - Plébéien
 - Figure
@@ -9,12 +9,11 @@ Le joueur peut gravir des échelons politiques, le but de cette ascension est d'
 - Questeur
 - Préteur
 - Consul
+- Empereur
 
 Afin de grimper à l’échelon suivant le joueur devra remplir plusieurs conditions : 
 
 - Payer la somme d'argent demandée pour soudoyer des hommes de rang supérieur et obtenir leur parrainage.
 - Avoir une popularité suffisante.
 
-Chaque rang permet d'avoir des chambres (Normales, Champion) supplémentaires à construire dans le Ludus.
-
-Ils permettent aussi d'avoir accès à de meilleures arènes.
+Ainsi en gagnant un rang, le laniste fait grandir le ludus et gagne des places pour des gladiateurs supplémentaires, il a accès a plus de debloquages chez le forgeron et plus d'editors le contactent.
