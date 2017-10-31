@@ -1,11 +1,10 @@
 Le Ludus est la caserne des [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur), c'est la base d'opérations du joueur.
 
-# Entraînement 🎯
+# Sections
 
-Il est possible d'envoyer ses gladiateurs s'entraîner de différentes manières : 
+Le ludus a différentes sections dans lesquelles il est possible d'affecter les gladiateurs pour obtenir différents résultats.
 
-- Entraînement de Force
-- Entraînement de Vitesse
+## Entrainement de Force 💪
 
 La mise en place d'un entraînement pour un gladiateur lui demandera un certain nombre de jours (fixé par le laniste), de l'argent, de la volonté et de la fatigue.
 
@@ -25,23 +24,37 @@ _IDEE : Plus le gladiateur passe de jours à l'entraînement moins ces jours son
 _Ainsi on force le joueur a prévoir de grandes plages d'entraînement ce qui peut être gênant en cas d'imprévu._
 */
 
-# Orgie 🍻 
+## Entrainement de Vitesse 🏃
 
-Il est possible d'organiser une orgie dans le ludus.
+Le système est identique a celui de l'entrainement de force.
 
-Cela aura pour effet d'augmenter la volonté des gladiateurs mais les fatiguera, le gladiateur écopera d'un [statut d’ébriété]().
+## Chambre d'isolement 😧
 
-Afin d'organiser une orgie, le joueur aura a cliquer sur l'onglet correspondant puis on lui proposera de glisser des gladiateurs dans l’événement.
+Quand un gladiateur est envoyé a la chambre d'isolement il souffre d'une grande baisse de volonté et une baisse plus légère de force et de vitesse au profit d'un gain d'obéissance.
 
-Une fois l’événement crée on peut modifier la liste des gladiateurs présents a l'orgie jusqua sa réalisation.
+Ces changements de stats sont de plus fort au fur et a mesure du temps.
 
-Pour organiser une orgie il faudra au laniste payer une certaine somme, cette somme est proportionnelle au nombre de gladiateurs qui seront présents a cette orgie. Une fois l'orgie commencée la somme est preveleve.
+Il est possible d'envoyer un gladiateur pour une durée limitée ou indéterminée.
 
-# Punition 📏
+Cette solution est plus rentable que le fouet sur le long terme mais elle prends plus de temps.
 
-Il est possible de punir des gladiateurs pour faire augmenter leur obéissance au détriment de leur volonté.
-Pour se faire il faut les envoyer dans une chambre d'isolement.
+## Salle de repos 🛏️
 
-## Forgeron
+Même principe que pour la chambre d'isolement, mais en inversant obéissance et volonté.
 
-Vu que les armaturas sont très liées aux armes et à leurs stats, pour débloquer une armatura il faut développer son stuff chez un forgeron. On aura un arbre de recherche qui permettra d'améliorer certaines armes avec de l'argent et des défis à remplir (Exemple : Tuer 5 sécutor pour débloquer ****).
+# Événements
+
+Il est possible d'organiser des [événements](https://github.com/SkarkS/Ludus-Maximus/wiki/Evenements#ludus) dans le ludus.
+
+# Forgeron
+
+Le forgeron est utile pour améliorer les armes des armaturas.
+
+Ainsi si le gladius est amélioré étant donné que plusieurs armaturas l'utilisent elles bénéficieront toutes de cette amélioration.
+
+Afin de débloquer une amélioration il faudra de l'argent et accomplir un défi.
+
+_Exemple de défi : Tuer 5 Mirmillo._
+
+Les classes se débloquent en recherchant leurs armes.
+
