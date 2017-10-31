@@ -79,10 +79,6 @@ Mettre un gladiateur en position défensive lui permet de récupérer une portio
 
 Si l'endurance d'un combattant tombe à 0%, il sera [épuisé](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts#statuts-en-combat-seulement).
 
-# Evolution des compétences 📊 
-
-Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) à certaines compétences.
-
 # Traits
 
 Les gladiateurs ont des traits de caractère définitifs.
