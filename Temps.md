@@ -20,4 +20,4 @@ Le joueur a X jours pour atteindre le plus haut poste de la république (Empereu
 
 # Gladiateur
 
-Les gladiateurs vieillissent au fil du temps.
+Les gladiateurs vieillissent au fil du temps. Au bout d'un certains age ils peuvent écoper d'un [statut]() de vieillesse.
