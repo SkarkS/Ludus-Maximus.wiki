@@ -82,3 +82,13 @@ Si l'endurance d'un combattant tombe à 0%, il sera [épuisé](https://github.co
 # Evolution des compétences 📊 
 
 Il est possible d'entraîner un [gladiateur](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) à certaines compétences.
+
+# Traits
+
+Les gladiateurs ont des traits de caractère définitifs.
+
+Ces traits peuvent être natifs ou gagnes après un combat, lors d'un événement.
+
+Ils auront une influence sur les statistiques et/ou les relations du gladiateur.
+
+_Exemple de trait : Borgne._
