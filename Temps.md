@@ -10,4 +10,14 @@ Un bouton permet d’accélérer le passage du temps, l’accélération se fait
 
 # Calendrier
 
-En mode [gestion](), le calendrier
+En mode [gestion](), le calendrier est toujours affiché dans le coin inférieur gauche de l'écran.
+
+Tout les [événements]() sont listés par ordre chronologiques. Si le joueur a plus d’événements à venir que la liste ne peux en afficher, une flèche apparaît alors sous le dernier élément, ce qui permet d'afficher la liste complète dans une fenêtre à part. Cliquer sur un événement permet d'en afficher ces détails.
+
+# Limite de temps finale
+
+Le joueur a X jours pour atteindre le plus haut poste de la république (Empereur). Certains événements pourrons faire fluctuer cette limite.
+
+# Gladiateur
+
+Les gladiateurs vieillissent au fil du temps.
