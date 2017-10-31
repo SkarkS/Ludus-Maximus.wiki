@@ -28,9 +28,13 @@ _Ainsi on force le joueur a prévoir de grandes plages d'entraînement ce qui pe
 # Orgie 🍻 
 
 Il est possible d'organiser une orgie dans le ludus.
+
 Cela aura pour effet d'augmenter la volonté des gladiateurs mais les fatiguera, le gladiateur écopera d'un [statut d’ébriété]().
+
 Afin d'organiser une orgie, le joueur aura a cliquer sur l'onglet correspondant puis on lui proposera de glisser des gladiateurs dans l’événement.
+
 Une fois l’événement crée on peut modifier la liste des gladiateurs présents a l'orgie jusqua sa réalisation.
+
 Pour organiser une orgie il faudra au laniste payer une certaine somme, cette somme est proportionnelle au nombre de gladiateurs qui seront présents a cette orgie. Une fois l'orgie commencée la somme est preveleve.
 
 # Punition 📏
