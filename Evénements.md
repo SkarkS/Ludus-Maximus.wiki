@@ -1,4 +1,4 @@
-Il existe differents types d'evenements qui s'affichent dans le calendrier.
+Il existe différents types d’événements qui s'affichent dans le calendrier.
 
 # Ludus
 
@@ -10,7 +10,7 @@ Il est possible d'organiser une orgie dans le ludus.
 
 Cela aura pour effet d'augmenter la volonté des gladiateurs mais les fatiguera, le gladiateur écopera d'un [statut d’ébriété]().
 
-Une fois l’événement crée on peut modifier la liste des gladiateurs présents a l'orgie jusqu'a sa réalisation.
+Une fois l’événement crée on peut modifier la liste des gladiateurs présents a l'orgie jusqu’à sa réalisation.
 
 Pour organiser une orgie il faudra au laniste payer une certaine somme, cette somme est proportionnelle au nombre de gladiateurs qui seront présents a cette orgie. Une fois l'orgie commencée la somme est prélevée.
 
