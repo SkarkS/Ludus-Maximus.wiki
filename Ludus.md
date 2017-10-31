@@ -48,13 +48,10 @@ Il est possible d'organiser des [événements](https://github.com/SkarkS/Ludus-M
 
 # Forgeron
 
-Le forgeron est utile pour améliorer les armes des armaturas.
+Le but du forgeron est de débloquer des classes en découvrant des plans pour un nouvel équipement.
+Afin de débloquer une classe il faudra de l'argent et accomplir un défi.
 
-Ainsi si le gladius est amélioré étant donné que plusieurs armaturas l'utilisent elles bénéficieront toutes de cette amélioration.
-
-Afin de débloquer une amélioration il faudra de l'argent et accomplir un défi.
+Les défis sont disponibles selon le niveau politique du joueur, ils se débloquent en progressant politiquement car la taille de la forge grandit en améliorant son ludus.
 
 _Exemple de défi : Tuer 5 Mirmillo._
-
-Les classes se débloquent en recherchant leurs armes.
 
