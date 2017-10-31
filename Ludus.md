@@ -27,7 +27,8 @@ _Ainsi on force le joueur a prévoir de grandes plages d'entraînement ce qui pe
 
 # Orgie 🍻 
 
-Il est possible d'organiser une orgie dans le ludus pour augmenter la volonté des gladiateurs.
+Il est possible d'organiser une orgie dans le ludus.
+Cela aura pour effet d'augmenter la volonté des gladiateurs mais les fatiguera, le gladiateur écopera d'un [statut d’ébriété]().
 
 # Punition 📏
 
