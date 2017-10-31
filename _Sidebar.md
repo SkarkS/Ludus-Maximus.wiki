@@ -2,6 +2,6 @@
 
 ## Développé par : 
 
-Julien Gonzalez :gabon: 
+Julien Gonzalez 🎲 
 
 Raphaël Embarbe 🐙
