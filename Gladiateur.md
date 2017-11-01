@@ -53,6 +53,12 @@ Il est possible de promouvoir n'importe quel gladiateur au rang de [Doctor](http
 
 Les gladiateurs guérissent de leurs blessures en plus ou moins de temps selon la gravité de la blessure.
 
+Il existe plusieurs types de blessures : 
+
+- Blessure légère
+- Blessure moyenne
+- Blessure lourde
+
 # Altération de statut
 
 *Article détaillé [Statuts](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts)*
