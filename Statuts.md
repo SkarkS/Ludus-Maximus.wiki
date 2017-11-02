@@ -43,4 +43,4 @@ Un gladiateur aveuglé verra sa précision baissée de 30% pour le prochain tour
 
 Quand un gladiateur porte trop de coups à la suite et tombe à 0% d'endurance, il est épuisé.
 
-Il est alors incapable d'attaquer jusqu’à ce que son endurance soit remontée a 50%.
+Il est alors obligé de sauter son tour jusqu’à ce que son endurance soit remontée a 50%.
