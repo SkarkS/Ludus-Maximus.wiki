@@ -2,17 +2,22 @@ Il existe différents statuts pour les gladiateurs :
 
 # Statuts généraux
 
-## Blessé
+## Blessure légère
 
-Un gladiateur est blessé quand il revient d'un combat avec moins de 50 points de santé.
+Un gladiateur est légèrement blessé quand il revient d'un combat avec moins de 100 points de santé.
 
-Il sera guéri au bout d'un certain temps d'inactivité (en fonction de sa Volonté), mais il est cependant possible de l'envoyer combattre à nouveau, il souffrira alors de -10% a chacune de ses compétences.
+Il sera guéri au bout d'un certain temps d'inactivité (en fonction de sa Volonté), mais il est cependant possible de l'envoyer combattre à nouveau, il souffrira alors de -5% a chacune de ses compétences.
 
-## Lourdement blessé
+## Blessure moyenne
 
+Un gladiateur est moyennement blessé quand il revient d'un combat avec moins de 50 points de santé.
+
+Il sera guéri au bout d'un certain temps d'inactivité (en fonction de sa Volonté), mais il est cependant possible de l'envoyer combattre à nouveau, il souffrira alors de -15% a chacune de ses compétences.
+
+## Blessure lourde
 Un combattant lourdement blessé est revenu du combat avec moins de 10 points de santé.
 
-Il sera guéri et passera au statut de 'Blessé' au bout d'un certain temps d'inactivité (en fonction de sa Volonté), mais il est cependant possible de l'envoyer combattre à nouveau, il souffrira alors de -50% a chacune de ses compétences.
+Il sera guéri et passera au statut de 'Blessé' au bout d'un certain temps d'inactivité (en fonction de sa Volonté), mais il est cependant possible de l'envoyer combattre à nouveau, il souffrira alors de -40% a chacune de ses compétences.
 
 ## Fatigué
 
