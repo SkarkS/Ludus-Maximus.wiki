@@ -24,7 +24,7 @@ Au premier combat, le gladiateur est un [Provocator](https://fr.wikipedia.org/wi
 
 *N'ayant aucune défense, il compte surtout sur sa vitesse et ses talents*
 - [Retiarius](https://fr.wikipedia.org/wiki/R%C3%A9tiaire) 🔱 [Filet] (Multi)
-- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi/Syrien??)
+- [Laquearius](https://en.wikipedia.org/wiki/Laquearius) 🗡️ [Lasso] (Multi)
 
 ## Gladiateurs rares
 - [Crupellarius](https://fr.wikipedia.org/wiki/Crupellaire) 🛡 🔪 (Gaulois) (Tank) (Sidegrade du Mirmillo)
