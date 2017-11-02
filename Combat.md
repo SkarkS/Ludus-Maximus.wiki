@@ -1,13 +1,3 @@
-## Nouvelles stats
-
-Je propose l'ajout de 2 stats: Résilience et Esquive.
-
-Elle ne sont pas modifiable directement par le joueur, mais sont calculées par divers facteur, principalement:
-- Une compétence (Force/Vitesse)
-- Un bonus de classe
-
-De ce fait un Mirmillo ou un Crupellarius aura naturellement plus de résilience et aura un grand désavantage d'esquive face a un Thraex ou un Retiarius, le forcant ainsi a jouer défensivement et en longueur.
-
 Défense :
 
 Un bouton de position défensive sera mis en place. Selon la classe du gladiateur un multiplicateur plus ou moins fort sera appliqué à son esquive et sa résilience.
