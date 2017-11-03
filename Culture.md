@@ -1,12 +1,13 @@
 Les [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) ont tous une culture attribuée selon le [marchand](https://github.com/SkarkS/Ludus-Maximus/wiki/March%C3%A9) chez qui il a été obtenu.
+Les cultures viennent du fait que les gladiateurs viennent d'une zone du globe différente.
 
 # Prénoms
 
 Les [prénoms](https://github.com/SkarkS/Ludus-Maximus/wiki/Pr%C3%A9noms) des gladiateurs sont tirés aléatoirement d'une liste en fonction de leur culture.
 
-# Statistiques 📊 
+# Traits 📊 
 
-Les [statistiques](https://github.com/SkarkS/Ludus-Maximus/wiki/Statistiques-des-gladiateurs) des gladiateurs seront différentes selon leur culture.
+Un trait sera ajouté aux gladiateurs selon la région d'où ils viennent.
 
 # Relations 🗣 
 
