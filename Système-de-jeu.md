@@ -1,6 +1,6 @@
 Le jeu se divise en deux modes principaux, gestion et combat.
 
-## Gestion
+# Gestion
 
 L'écran principal est une vue de la ville mettant à disposition : 
 
@@ -10,7 +10,6 @@ L'écran principal est une vue de la ville mettant à disposition :
 - [Le sénat](https://github.com/SkarkS/Ludus-Maximus/wiki/S%C3%A9nat) (Disponible à partir de l'entrée au sénat du laniste).
 
 Il sera ensuite disponible tout le long du mode gestion un indicateur montrant l'année, le mois, le jour et l'heure qui passe.
-
 _Article détaillé [Temps](https://github.com/SkarkS/Ludus-Maximus/wiki/Temps)_
 
 Il sera affiché le montant d'argent du laniste et sa réputation.
@@ -19,7 +18,7 @@ Des popups arriveront lorsqu'un [événement](https://github.com/SkarkS/Ludus-Ma
 
 Des événements aléatoires peuvent se produire pendant le mode gestion.
 
-## [Combat](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat) ⚔️ 
+# [Combat](https://github.com/SkarkS/Ludus-Maximus/wiki/Combat) ⚔️ 
 
 Les combats se déroulent dans l'[arène](https://github.com/SkarkS/Ludus-Maximus/wiki/Ar%C3%A8nes) ou dans la rue (Inter Populus).
 
