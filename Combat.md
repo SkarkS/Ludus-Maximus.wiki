@@ -31,6 +31,18 @@ Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépen
 - Le glaive des scutarii coûte 2 PA (une attaque par tour)
 - La dague/lance/trident des parmatii/nudii coute 1 PA (2 attaques par tour ou moyen de se mettre en defense après une attaque)
 
+## Execution
+
+Quand un autre gladiateur se retrouve avec - de 10% de vie, il est susceptible d'être exécuté, dans cette position il ne peut plus rien faire à part demander grâce si sa volonté est assez forte. (Et son obéissance au cas où c'est un gladiateur appartenant au laniste).
+
+Quand un gladiateur est en position d'être exécuté et que le laniste à décider de le cibler avec un autre gladiateur, le laniste se voit offrir le choix d’exécuter ce gladiateur de 2 façons : 
+
+- Sauvagement
+Cette façon d’exécuter ravira la foule mais entraînera un malus de volonté et d’obéissance, elle aura une chance de créer chez le gladiateur un trait qui sera apparenté à de la folie.
+
+- Proprement
+Exécuter un gladiateur proprement ne produit rien, elle évitera juste les effets de le faire sauvagement.
+
 # Foule 👏👏👏 
 
 ## Etats de la foule
