@@ -5,6 +5,7 @@ Le but du laniste est de chauffer la foule en offrant un beau spectacle.
 
 ## Offrir un beau spectacle
 Pour offrir un beau spectacle il faut cumuler des événements positifs sur la foule, ce qui permettra de changer son état, si pendant le tour entier aucun événement positif n'est déclaré ou si c'est la fin du combat, la foule se calme, son état régresse, cet effet est exponentiel en relation avec le nombre de tour "nuls" qui se cumulent.
+L'état de la foule est gardée tout le long d'un jeu, elle régresse juste un peu entre les combats.
 
 ### Événements positifs sur la foule
 - Un coup porté
