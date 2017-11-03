@@ -17,7 +17,13 @@ En fonction de la vitesse la maniabilité d'une arme est plus ou moins facile.
  
 # Système de combat ⚔️ 
 
-Les combat se déroulent au tour par tour, chaque gladiateur a accès à une attaque de base et 4 attaques spéciales en fonction de leur classe.
+Les combat se déroulent au tour par tour.
+
+Les événements qui surviendront lors du combat auront pour la plupart un effet sur la foule.
+_Article détaillé Foule_
+
+ chaque gladiateur a accès à une attaque de base et 4 attaques spéciales en fonction de leur classe.
+
 
 Un système de fatigue est mis en place, les attaques ont un coût en endurance et le gladiateur reprend de l'endurance à chaque tour.
 
@@ -42,35 +48,3 @@ Cette façon d’exécuter ravira la foule mais entraînera un malus de volonté
 
 - Proprement
 Exécuter un gladiateur proprement ne produit rien, elle évitera juste les effets de le faire sauvagement.
-
-# Foule 👏👏👏 
-
-## Etats de la foule
-
-Il existe 4 états de foule : 
-
-### Calme 😐 
-Visuellement La foule est tranquille.
-Il n'y a pas de bonus remporté à la fin du combat.
-
-### Joyeuse 😃 
-Visuellement la foule bouge, des poings en l'air sont lancés.
-Le bonus de [réputation](https://github.com/SkarkS/Ludus-Maximus/wiki/R%C3%A9putation) et [d'argent](https://github.com/SkarkS/Ludus-Maximus/wiki/Economie) est moyen.
-
-### Surexcitée 😂 
-Visuellement La foule est ultra mobile, les gens forniquent, les femmes montrent leurs seins, ils crient.
-Le bonus de réputation et d'argent est au maximum.
-
-### Énervée 😡 
-Visuellement La foule est sauvage, les gens se battent, des fruits et du pain sont lancés dans l'arène.
-Une perte de réputation est donné, aucune perte d'argent.
-
-## Evolution de la foule
-
-Pour modifier positivement l'état de la foule il faudra : 
-- Qu'un des gladiateurs se relève d'une mort certaine
-- Que des coups critiques soient infligés
-- Qu'un gladiateur fasse le show
-- Qu'un coup soit porté
-
-Si pendant le tour entier, aucune hausse d'état n'est déclarée, la foule se calme, cet effet est exponentiel en relation avec le nombre de tour "nuls" qui se cumulent.
