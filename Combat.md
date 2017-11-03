@@ -74,4 +74,3 @@ Pour modifier positivement l'état de la foule il faudra :
 - Qu'un coup soit porté
 
 Si pendant le tour entier, aucune hausse d'état n'est déclarée, la foule se calme, cet effet est exponentiel en relation avec le nombre de tour "nuls" qui se cumulent.
-
