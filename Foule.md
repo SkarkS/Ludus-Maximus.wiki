@@ -29,7 +29,7 @@ Il existe 4 états de foule :
 
 ### Surexcitée 😂
 
-### En trans 😂😂😂
+### En transe  😂😂😂
 
 ## Paye
 
