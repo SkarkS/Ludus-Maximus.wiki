@@ -27,3 +27,5 @@ Les combats se déroulent au tour par tour, les choix d'attaque sont pris par le
 Un combat s'arrête quand l'une des 2 équipes ou l'un des 2 [gladiateurs](https://github.com/SkarkS/Ludus-Maximus/wiki/Gladiateur) est vaincu.
 
 Plus un combat est formidable et plus la foule est excitée, cela rapporte donc plus de réputation et d'argent.
+
+_Article détaillé [Foule](https://github.com/SkarkS/Ludus-Maximus/wiki/Foule)_
