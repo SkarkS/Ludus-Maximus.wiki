@@ -69,7 +69,7 @@ Elle est calculée grâce à la compétence de Vitesse et à un taux fixe de cla
 
 Généralement à 100%, elle peut être diminuées plus ou moins définitivement par divers altérations de [statuts](https://github.com/SkarkS/Ludus-Maximus/wiki/Statuts).
 
-## Endurance
+## Endurance ** Pas un Attribut **
 
 Chaque combattant commence le combat avec 100% de son endurance, chaque action coûte de l'endurance (ex: l'attaque de base coûte 25/35).
 
