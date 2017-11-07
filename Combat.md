@@ -4,13 +4,13 @@ Un bouton de position défensive sera mis en place. Selon la classe du gladiateu
 
 Calcul des dégâts :
 
-Une formule qui prendrait en compte 2 nouvelles stats pour chaque arme
+Une formule qui prendrait en compte 2 nouvelles stats pour chaque classe
 - Un nombre de dégâts de base
 - Un multiplicateur qui utilise la compétence de Force
 
-Ainsi on pourrait avoir un gladius de Mirmillo qui a pas beaucoup de dégâts de base, mais qui a un gros multiplicateur de Force, ce qui t'encourage a monter a mort la Force pour vraiment faire du lourd dégats.
+Ainsi on pourrait avoir un Mirmillo qui a pas beaucoup de dégâts de base, mais qui a un gros multiplicateur de Force, ce qui t'encourage a monter a mort la Force pour vraiment faire du lourd dégats.
 
-En face tu aurais une dague de Thraex qui a des bons dégâts de bases mais pas beaucoup de multiplicateur Force, du coup t'es pas vraiment encouragé a monter la Force et si tu veux faire mal, vaut mieux bien te servir de tes deux attaques par tour.
+En face tu aurais un Thraex qui a des bons dégâts de bases mais pas beaucoup de multiplicateur Force, du coup t'es pas vraiment encouragé a monter la Force et si tu veux faire mal, vaut mieux bien te servir de tes deux attaques par tour.
 
 Même genre de formule pour calculer le coût en Endurance d'une attaque.
 En fonction de la vitesse la maniabilité d'une arme est plus ou moins facile.
@@ -22,8 +22,7 @@ Les combat se déroulent au tour par tour.
 Les événements qui surviendront lors du combat auront pour la plupart un effet sur la foule.
 _Article détaillé Foule_
 
- chaque gladiateur a accès à une attaque de base et 4 attaques spéciales en fonction de leur classe.
-
+Chaque gladiateur a accès à une attaque de base et 4 [talents](https://github.com/SkarkS/Ludus-Maximus/wiki/Talent) en fonction de leur classe.
 
 Un système de fatigue est mis en place, les attaques ont un coût en endurance et le gladiateur reprend de l'endurance à chaque tour.
 
@@ -33,7 +32,7 @@ Tout gladiateur a 2 PA par tour.
 
 La plupart des talents coûtent le max de PA, et se mettre en position défensive fini le tour, peu importe le nombre de PA restant.
 
-Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) **dépends de l'arme utilisée**. Exemple:
+Le coût en PA d'une attaque de base (ainsi que son coût en Endurance) dépends de la classe. Exemple:
 - Le glaive des scutarii coûte 2 PA (une attaque par tour)
 - La dague/lance/trident des parmatii/nudii coute 1 PA (2 attaques par tour ou moyen de se mettre en defense après une attaque)
 
