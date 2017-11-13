@@ -2,6 +2,8 @@ Il existe différents statuts pour les gladiateurs :
 
 # Statuts généraux
 
+Les statuts généraux sont des traits pour un gladiateur.
+
 ## Blessure légère
 
 Un gladiateur est légèrement blessé quand il revient d'un combat avec moins de 100 points de santé.
